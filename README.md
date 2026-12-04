@@ -2,9 +2,7 @@
 
 <img src="./illustration.png" alt="Coding illustration" width="450" />
 
-### Full Stack Developer · B.Tech Information Technology
 
-**Bannari Amman Institute of Technology**
 
 </div>
 
