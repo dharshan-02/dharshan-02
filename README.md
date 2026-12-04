@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/dharshan-02/dharshan-02/main/assets/profile-banner.svg" alt="Dharshan B — Full Stack Developer and B.Tech IT student" width="100%" />
+<img src="./illustration.png" alt="Coding illustration" width="450" />
 
 ### Full Stack Developer · B.Tech Information Technology
 
