@@ -17,9 +17,7 @@ I'm **Dharshan B**, a final-year Information Technology student who enjoys turni
 - 🛡️ Exploring cybersecurity and secure software practices
 - 🌱 Always learning, building, and improving
 
-## Currently building
 
-A **tuition center management app** with Flutter to organize student enrollment, attendance, and fee tracking.
 
 ## Technologies
 
