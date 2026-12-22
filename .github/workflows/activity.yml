@@ -1,0 +1,33 @@
+name: Refresh contribution artwork
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 2,14 * * *'
+  push:
+    branches: [main]
+    paths: ['scripts/activity.cjs', '.github/workflows/activity.yml']
+permissions:
+  contents: write
+concurrency:
+  group: profile-artwork
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render the public GitHub calendar
+        shell: bash
+        run: |
+          set -eo pipefail
+          curl -fsSL --max-time 30 --retry 3 https://github.com/users/dharshan-02/contributions | node scripts/activity.cjs
+      - name: Save changed images
+        run: |
+          git add assets/activity.svg assets/calendar.svg assets/snake.svg
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Refresh contribution graph and snake"
+            git push origin HEAD:main
+          fi
