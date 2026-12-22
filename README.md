@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <sub>I build <strong>offline-first apps</strong>, developer tools, and AI that checks its sources.</sub><br />
+  <sub>I build <strong>offline-first apps</strong>, developer tools, and&nbsp;AI&nbsp;that&nbsp;checks&nbsp;its&nbsp;sources.</sub><br />
   <a href="https://dharshann.vercel.app/"><img src="./assets/showcase/link-site.svg" alt="Portfolio" /></a><a href="https://www.linkedin.com/in/02-dharshan/"><img src="./assets/showcase/link-network.svg" alt="LinkedIn" /></a><a href="https://github.com/dharshan-02?tab=repositories"><img src="./assets/showcase/link-source.svg" alt="Repositories" /></a>
 </p>
 
