@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="158" viewBox="0 0 412 158" font-family="Arial, sans-serif" role="img">
+<title>Evaluation Hub. Run code in isolated containers and export grading reports as PDFs. Docker · Node.js.</title>
+
+<defs>
+<linearGradient id="paper" x2="1" y2=".72"><stop stop-color="#171b36"/><stop offset="1" stop-color="#0a1020"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#7456de" stop-opacity="0"/><stop offset=".66" stop-color="#9373ff"/><stop offset=".82" stop-color="#8affff"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></linearGradient>
+<radialGradient id="ember"><stop stop-color="#0daac3" stop-opacity=".35"/><stop offset="1" stop-color="#1c60b0" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1" fill="#7ccfff" opacity=".19"/></pattern>
+<clipPath id="mask"><rect x="3.5" y="4.5" width="405" height="149" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#mask)">
+<rect width="100%" height="100%" fill="url(#paper)"/>
+<ellipse class="glow" cx="34" cy="10" rx="130" ry="98" fill="url(#ember)" opacity=".55" style="animation-delay:-2.0100000000000002s"/>
+
+<g transform="translate(39 36)"><rect x="-17" y="-17" width="34" height="34" rx="10" fill="#38bdf8" fill-opacity=".09" stroke="#46cdef" stroke-opacity=".23"/><g stroke="#60edf0" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="-13" y="-10" width="26" height="20" rx="4"/><path d="M-7-4l4 4-4 4"/><path class="cursor" d="M1 4h6"/></g></g>
+<text x="66" y="43" font-size="21" font-weight="bold" letter-spacing="-.6" fill="#f1f5f9">Evaluation Hub</text>
+<path d="M371 41l12-12m-11 0h11v11" fill="none" stroke="#a5b4fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="23" y="77" font-size="16" fill="#c4cce5">Run code in isolated containers and export</text><text x="23" y="97" font-size="16" fill="#c4cce5">grading reports as PDFs.</text>
+<g transform="translate(23 111)"><rect x=".5" y=".5" width="80" height="25" rx="8" fill="#ffffff" fill-opacity=".048" stroke="#ffffff" stroke-opacity=".098"/><circle cx="13" cy="13" r="3.3" fill="#50baff"/><text x="23" y="17.8" fill="#d6e4f9" font-size="13.6">Docker</text></g><g transform="translate(111 111)"><rect x=".5" y=".5" width="80" height="25" rx="8" fill="#ffffff" fill-opacity=".048" stroke="#ffffff" stroke-opacity=".098"/><circle cx="13" cy="13" r="3.3" fill="#83d66a"/><text x="23" y="17.8" fill="#d6e4f9" font-size="13.6">Node.js</text></g>
+</g>
+<rect x="3.5" y="4.5" width="405" height="149" rx="16" fill="none" stroke="#323e68"/>
+<g clip-path="url(#mask)"><g transform="scale(1 1)"><rect x="8" y="4" width="142" height="2.5" fill="url(#edge)" class="gleam" style="animation-delay:-5.29s"/></g></g>
+</svg>

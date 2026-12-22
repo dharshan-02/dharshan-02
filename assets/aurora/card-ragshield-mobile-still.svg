@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="180" viewBox="0 0 412 180" font-family="Arial, sans-serif" role="img">
+<title>RAGShield — AI security · Private repository. Screens prompts for hidden instructions and flags conflicting sources before answering. Python · FastAPI · Next.js · Qdrant.</title>
+
+<defs>
+<linearGradient id="paper" x2="1" y2=".72"><stop stop-color="#171b36"/><stop offset="1" stop-color="#0a1020"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#7456de" stop-opacity="0"/><stop offset=".66" stop-color="#9373ff"/><stop offset=".82" stop-color="#8affff"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></linearGradient>
+<radialGradient id="ember"><stop stop-color="#855bff" stop-opacity=".35"/><stop offset="1" stop-color="#5b5de4" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1" fill="#7ccfff" opacity=".19"/></pattern>
+<clipPath id="mask"><rect x="3.5" y="4.5" width="405" height="171" rx="16"/></clipPath>
+<radialGradient id="aurora"><stop stop-color="#20d4df" stop-opacity=".36"/><stop offset="1" stop-color="#2879fc" stop-opacity="0"/></radialGradient></defs>
+<g clip-path="url(#mask)">
+<rect width="100%" height="100%" fill="url(#paper)"/>
+<ellipse class="glow" cx="34" cy="10" rx="130" ry="98" fill="url(#ember)" opacity=".55" style="animation-delay:-0s"/>
+
+<g transform="translate(39 36)"><rect x="-17" y="-17" width="34" height="34" rx="10" fill="#6b86ff" fill-opacity=".09" stroke="#82bbff" stroke-opacity=".23"/><g stroke="#68e9f6" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0-12C4-9 8-8 11-8V0Q10 9 0 13Q-10 9-11 0V-8Q-5-8 0-12Z"/><path class="check" d="M-5 0l3 3 7-7"/></g></g>
+<text x="66" y="43" font-size="21" font-weight="bold" letter-spacing="-.6" fill="#f1f5f9">RAGShield</text>
+<g transform="translate(193 23)"><rect width="94" height="25" rx="12.5" fill="#a394ff" fill-opacity=".09" stroke="#9986f9" stroke-opacity=".28"/><g stroke="#ccb6ff" stroke-width="1.6" fill="none"><rect x="13" y="11" width="10" height="8" rx="2"/><path d="M15 11V9a3 3 0 016 0v2"/></g><text x="31" y="17" font-weight="bold" font-size="12.7" fill="#cec1ff">Private</text></g>
+<text x="23" y="74" font-size="16" fill="#c4cce5">Screens prompts for hidden instructions</text><text x="23" y="94" font-size="16" fill="#c4cce5">and flags conflicting sources before</text><text x="23" y="114" font-size="16" fill="#c4cce5">answering.</text>
+<g transform="translate(23 133)"><rect x=".5" y=".5" width="80" height="25" rx="8" fill="#ffffff" fill-opacity=".048" stroke="#ffffff" stroke-opacity=".098"/><circle cx="13" cy="13" r="3.3" fill="#ffce51"/><text x="23" y="17.8" fill="#d6e4f9" font-size="13.6">Python</text></g><g transform="translate(111 133)"><rect x=".5" y=".5" width="83" height="25" rx="8" fill="#ffffff" fill-opacity=".048" stroke="#ffffff" stroke-opacity=".098"/><circle cx="13" cy="13" r="3.3" fill="#47d2b3"/><text x="23" y="17.8" fill="#d6e4f9" font-size="13.6">FastAPI</text></g><g transform="translate(202 133)"><rect x=".5" y=".5" width="78" height="25" rx="8" fill="#ffffff" fill-opacity=".048" stroke="#ffffff" stroke-opacity=".098"/><circle cx="13" cy="13" r="3.3" fill="#f2ebea"/><text x="23" y="17.8" fill="#d6e4f9" font-size="13.6">Next.js</text></g><g transform="translate(288 133)"><rect x=".5" y=".5" width="80" height="25" rx="8" fill="#ffffff" fill-opacity=".048" stroke="#ffffff" stroke-opacity=".098"/><circle cx="13" cy="13" r="3.3" fill="#ff5476"/><text x="23" y="17.8" fill="#d6e4f9" font-size="13.6">Qdrant</text></g>
+</g>
+<rect x="3.5" y="4.5" width="405" height="171" rx="16" fill="none" stroke="#6555b8"/>
+<g clip-path="url(#mask)"><g transform="scale(1 1)"><rect x="8" y="4" width="142" height="2.5" fill="url(#edge)" class="gleam" style="animation-delay:-1.90s"/></g></g>
+</svg>
