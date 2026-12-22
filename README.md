@@ -49,10 +49,10 @@
 ### Tech stack
 
 <picture>
-  <source media="(max-width: 720px) and (prefers-reduced-motion: reduce)" srcset="./assets/brands-mobile-still.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/brands-still.svg" />
-  <source media="(max-width: 720px)" srcset="./assets/brands-mobile.svg" />
-  <img src="./assets/brands.svg" width="100%" alt="TypeScript, JavaScript, React, Node.js, Express, Java, Spring, C, Git, PostgreSQL, MongoDB, MySQL, Redis, Docker, Linux, Postman, AWS, Google Cloud" />
+  <source media="(max-width: 720px) and (prefers-reduced-motion: reduce)" srcset="./assets/stack24-mobile-still.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/stack24-still.svg" />
+  <source media="(max-width: 720px)" srcset="./assets/stack24-mobile.svg" />
+  <img src="./assets/stack24.svg" width="100%" alt="TypeScript, JavaScript, Java, Kotlin, C, Flutter, React, Node.js, Bootstrap, Tailwind CSS, Express, Spring, PostgreSQL, MySQL, MongoDB, Redis, IndexedDB, Firebase, Git, Docker, Linux, Postman, AWS, Google Cloud" />
 </picture>
 
 ### GitHub activity
