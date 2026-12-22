@@ -15,7 +15,7 @@
   <a href="https://github.com/dharshan-02?tab=repositories"><b>Repositories</b></a>
 </p>
 
-I'm **Dharshan**, a final-year B.Tech Information Technology student at **Bannari Amman Institute of Technology**. I build offline-first apps and developer tools. When I built ContinuityOS, I made sure a refresh would restore your place in the document along with your edits.
+I'm **Dharshan**, a full-stack developer who builds offline-first apps and developer tools. When I built ContinuityOS, I made sure a refresh would restore your place in the document along with your edits.
 
 ## Selected work
 
@@ -36,8 +36,8 @@ I'm **Dharshan**, a final-year B.Tech Information Technology student at **Bannar
   </tr>
 </table>
 
-- **[Automated Student Evaluation Hub](https://github.com/dharshan-02/Evaluation-Platform)** runs and grades **20+ submissions concurrently**, checks for plagiarism, and generates PDF reports.
-- **[Knowledge Sharing Portal](https://github.com/dharshan-02/Knowledge-Sharing)** uses role-based publishing permissions. I cut retrieval latency by **30%** with MongoDB indexes and query tuning.
+- **[Automated Student Evaluation Hub](https://github.com/dharshan-02/Evaluation-Platform)** runs and grades code submissions in parallel, checks for plagiarism, and generates PDF reports.
+- **[Knowledge Sharing Portal](https://github.com/dharshan-02/Knowledge-Sharing)** lets teams control who can publish and access content using role-based permissions.
 
 ## Tools I use
 
@@ -47,22 +47,6 @@ I'm **Dharshan**, a final-year B.Tech Information Technology student at **Bannar
 | Web & APIs | React, HTML, CSS, Node.js, Express, Spring Boot |
 | Data | PostgreSQL, MongoDB, MySQL, Redis, IndexedDB |
 | Development & cloud | Git, Docker, Linux, Postman, AWS, Google Cloud |
-
-## Hackathons
-
-- **SpectoV National Hackathon 2026** · Finalist with ContinuityOS, which I built independently.
-- **Forge Hackathon 2026** · Finalist.
-
-<details>
-  <summary><b>Education &amp; certifications</b></summary>
-
-- B.Tech in Information Technology, Bannari Amman Institute of Technology · Expected 2027
-- Diploma in Information Technology, PSG Polytechnic College · 2024
-- Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate
-- SAP Certified – Backend Developer, SAP Cloud Application Programming Model
-- CCNA · Cisco Networking Academy
-
-</details>
 
 <p align="center">
   <img src="./assets/dusk.svg" width="100%" alt="" />
