@@ -28,35 +28,54 @@ for (const [i,day] of days.entries()) {
 const fmt=(d,year=false)=>new Date(d.date).toLocaleDateString('en-GB',{timeZone:'UTC',day:'numeric',month:'short',year:year?'numeric':undefined})
 const period=fmt(days[0],true)+' – '+fmt(days.at(-1),true)
 const duration=n=>n+(n===1?' day':' days')
-const text=(x,y,value,size=22,color='#dacff8',anchor='start',bold=400)=>`<text x="${x}" y="${y}" font-size="${size}" fill="${color}" text-anchor="${anchor}" font-weight="${bold}">${value}</text>`
-const wrap=(height,title,body)=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 ${height}" width="1200" height="${height}" font-family="Arial,sans-serif" role="img">
-<title>${title}</title>
-<defs>
-<linearGradient id="sky" x2="1" y2=".4"><stop stop-color="#10112b"/><stop offset=".65" stop-color="#20193f"/><stop offset="1" stop-color="#402044"/></linearGradient>
-<linearGradient id="sun"><stop stop-color="#a994ff"/><stop offset=".7" stop-color="#f78da2"/><stop offset="1" stop-color="#ffbf80"/></linearGradient>
-<linearGradient id="shade" x2="0" y2="1"><stop stop-color="#ff9a81" stop-opacity=".52"/><stop offset="1" stop-color="#fe81aa" stop-opacity=".04"/></linearGradient>
-</defs>
-<rect width="1200" height="${height}" rx="22" fill="url(#sky)"/>
-${body}
-</svg>\n`
+// Share data and scale across both GitHub picture sizes.
+const month=days.slice(-30)
+const maximum=Math.max(1,...month.map(d=>d.count))
+const scale=2*Math.ceil(maximum/2)
+const text=(x,y,value,size,color='#fff6ed',anchor='start',weight=400,extra='')=>
+  `<text x="${x}" y="${y}" font-size="${size}" fill="${color}" text-anchor="${anchor}" font-weight="${weight}" ${extra}>${value}</text>`
 const metrics=[['Contributions',total],['Current streak',duration(streak)],['Longest streak',duration(longest)]]
 const summary=metrics.map(([label,n])=>label+' '+n).join(', ')
-const stats=metrics.map(([label,n],i)=>text(200+400*i,78,n,55,i===1?'#ffbe89':'#fff5ea','middle',700)+text(200+400*i,119,label,26,'#ded3ff','middle')).join('\n')
-const month=days.slice(-30)
-const max=Math.max(1,...month.map(d=>d.count))
-const points=month.map(({count},i)=>[Math.round(55+i*1090/29),332-Math.round(98*count/max)])
-const line='M'+points.join(' L')
-const graph=`${stats}
-<path stroke="#665280" d="M400 42v80M800 42v80M48 149h1104"/>
-${text(48,184,'Daily contributions',26,'#fff2df','start',700)}
-${text(1152,184,fmt(month[0])+' – '+fmt(month.at(-1),true),23,'#e3d6f8','end')}
-<path d="M55 234H1145M55 283H1145M55 332H1145" stroke="#62537c" stroke-dasharray="4 5"/>
-<path d="${line} V332H55Z" fill="url(#shade)"/>
-<path d="${line}" fill="none" stroke="url(#sun)" stroke-width="5" stroke-linejoin="round"/>
-${points.map(([x,y],i)=>`<circle cx="${x}" cy="${y}" r="${month[i].count?6:3}" fill="${month[i].count?'#ffda9a':'#beadff'}"/>`+(month[i].count && month[i].count===max && month.findIndex(d=>d.count===max)===i?text(x,219,max,20,'#ffdcba','middle',700):'')).join('')}
-${text(48,376,'Streaks and total  ·  '+period,21,'#cbbde5')}`
-
-fs.writeFileSync('assets/activity.svg',wrap(405,summary+' · '+period,graph))
+function panel(mobile){
+  const width=mobile?770:1200, height=mobile?524:498
+  const margin=mobile?40:48, left=mobile?76:94, right=width-margin-10
+  const mid=width/2, spacing=mobile?248:391
+  const stats=metrics.map(([label,n],i)=>{
+    const x=mid+(i-1)*spacing
+    return text(x,mobile?84:93,n,mobile?52:67,i===1?'#ff664f':'#fff6e9','middle',400,'font-family="Georgia,Times New Roman,serif" letter-spacing="-1"')+
+      text(x,mobile?127:139,label,mobile?27:30,'#f2e6e0','middle')
+  }).join('\n')
+  const axis=[scale,scale/2,0].map((value,i)=>{
+    const y=278+71*i
+    return `<path d="M${left} ${y}H${right}" stroke="#494046" stroke-dasharray="5 6"/>`+text(left-16,y+8,value,mobile?26:22,'#d2c9c9','end')
+  }).join('\n')
+  const points=month.map(({count},i)=>[Math.round(left+i*(right-left)/29),420-Math.round(142*count/scale)])
+  const line='M'+points.join(' L')
+  const marks=points.map(([x,y],i)=>`<circle cx="${x}" cy="${y}" r="${month[i].count?6.5:3}" fill="${month[i].count?'#ffbc91':'#ff715f'}"/>`).join('')
+  const labelY=mobile?218:233
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" font-family="Arial,sans-serif" role="img">
+<title>${summary} · ${period}</title>
+<defs>
+<linearGradient id="base" x2="0" y2="1"><stop stop-color="#1c1b20"/><stop offset="1" stop-color="#0c0e13"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#fe422f" stop-opacity=".20"/><stop offset="1" stop-color="#fe422f" stop-opacity="0"/></radialGradient>
+<linearGradient id="shade" x2="0" y2="1"><stop stop-color="#ff5837" stop-opacity=".64"/><stop offset="1" stop-color="#f32a20" stop-opacity=".08"/></linearGradient>
+<linearGradient id="stroke"><stop stop-color="#f03127"/><stop offset=".73" stop-color="#ff6650"/><stop offset="1" stop-color="#ffae76"/></linearGradient>
+</defs>
+<rect width="${width}" height="${height}" rx="24" fill="url(#base)"/>
+<ellipse cx="${mid}" cy="90" rx="${spacing*.61}" ry="90" fill="url(#glow)"/>
+${stats}
+<path d="M${mid-spacing/2} 43V132M${mid+spacing/2} 43V132M${margin} ${labelY-54}H${width-margin}" stroke="#4b4143" stroke-width="2"/>
+${text(margin,labelY,'Daily contributions',31,'#fff6e9','start',700)}
+${text(width-margin,labelY,fmt(month[0])+' – '+fmt(month.at(-1),true),mobile?26:27,'#e1d6d2','end')}
+${axis}
+<path d="${line} V420H${left}Z" fill="url(#shade)"/>
+<path d="${line}" fill="none" stroke="url(#stroke)" stroke-width="5" stroke-linejoin="round"/>
+${marks}
+${text(mobile?mid:margin,mobile?482:469,'Streaks and total   /   '+period,mobile?26:23,'#c6bdbd',mobile?'middle':'start')}
+</svg>\n`
+}
+fs.writeFileSync('assets/activity.svg',panel(false))
+fs.writeFileSync('assets/activity-mobile.svg',panel(true))
 // Traverse each column once and clear active cells as the head arrives.
 const weeks=Math.ceil(days.length/7)
 const left=600-(weeks-1)*11

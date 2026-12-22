@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="390" height="86" viewBox="0 0 390 86" role="img" font-family="Arial,sans-serif"><title>Try TracePilot</title>
+<defs><clipPath id="edge"><rect width="390" height="86" rx="20"/></clipPath>
+</defs><g clip-path="url(#edge)"><rect x="1" y="1" width="388" height="84" rx="19" fill="#111319" stroke="#48434b" stroke-width="2"/>
+ <g transform="translate(71 43)" stroke-linecap="round" stroke-linejoin="round"><path fill="none" d="M-10-13L12 0-10 13Z" stroke="#ff5943" stroke-width="3" opacity="1"/></g>
+ <text x="107" y="54" font-size="31" fill="#fff7ee" font-weight="bold">Try TracePilot</text></g></svg>

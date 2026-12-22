@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306" height="86" viewBox="0 0 306 86" role="img" font-family="Arial,sans-serif"><title>LinkedIn</title>
+<defs><clipPath id="edge"><rect width="306" height="86" rx="20"/></clipPath>
+</defs><g clip-path="url(#edge)"><rect x="1" y="1" width="304" height="84" rx="19" fill="#111319" stroke="#48434b" stroke-width="2"/>
+ <g transform="translate(78 43)" stroke-linecap="round" stroke-linejoin="round"><path fill="none" d="M-14-5v20M-14-15v4M-4-5v20M-4 4C-4-9 13-9 13 3V15" stroke="#ff5943" stroke-width="6" opacity="1"/></g>
+ <text x="114" y="54" font-size="31" fill="#fff7ee" font-weight="bold">LinkedIn</text></g></svg>

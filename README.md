@@ -1,79 +1,61 @@
 <p align="center">
   <a href="https://dharshann.vercel.app/">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/horizon-still.svg" />
-      <img src="./assets/intro.svg" width="100%" alt="Dharshan B — Full-stack developer. A hiker watches the sun set over a mountain lake." />
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ink-still.svg" />
+      <img src="./assets/ink.svg" width="100%" alt="Dharshan B — Full-stack developer. A pagoda overlooks a lake at sunset." />
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://dharshann.vercel.app/"><b>Portfolio</b></a>
-  &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/02-dharshan/"><b>LinkedIn</b></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/dharshan-02?tab=repositories"><b>Repositories</b></a>
+  <a href="https://dharshann.vercel.app/"><img src="./assets/portfolio.svg" width="30%" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/02-dharshan/"><img src="./assets/linkedin.svg" width="30%" alt="LinkedIn" /></a>
+  <a href="https://github.com/dharshan-02?tab=repositories"><img src="./assets/repos.svg" width="30%" alt="Repositories" /></a>
 </p>
 
-## About me
+I'm **Dharshan**, a full-stack developer building offline-first apps and tools for code review. I built **ContinuityOS** to remember where you stopped working and **TracePilot** to show how a small code change can affect the rest of an app.
 
-I'm **Dharshan**, a full-stack developer who builds offline-first apps and developer tools. I like working on the details that help people pick up where they left off. In ContinuityOS, that means restoring the exact spot you were reading. In TracePilot, it means showing a reviewer which tests to run after a change.
-
-## Featured projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/dharshan-02/SNH-26---STATE-SYNC"><img src="./assets/continuityos.svg" width="100%" alt="ContinuityOS — Offline-first workspace" /></a>
-      <p>ContinuityOS saves edits offline. If changes from two devices conflict, it keeps both versions for review.</p>
-      <p><code>React</code> <code>IndexedDB</code> <code>PostgreSQL</code></p>
-      <a href="https://snh-26-state-sync.vercel.app/"><b>Demo</b></a> &nbsp; · &nbsp; <a href="https://github.com/dharshan-02/SNH-26---STATE-SYNC">Source</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/dharshan-02/TracePilot"><img src="./assets/tracepilot.svg" width="100%" alt="TracePilot — Code review for JavaScript and TypeScript" /></a>
-      <p>TracePilot follows imports to find files a pull request could affect and recommends which tests to run first.</p>
-      <p><code>TypeScript</code> <code>Node.js</code> <code>MongoDB</code></p>
-      <a href="https://tracepilot-ks.vercel.app/"><b>Demo</b></a> &nbsp; · &nbsp; <a href="https://github.com/dharshan-02/TracePilot">Source</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/dharshan-02/Evaluation-Platform"><img src="./assets/evaluation.svg" width="100%" alt="Automated Student Evaluation Hub" /></a>
-      <p>Run submissions in isolated containers, compare code for similarities, and export grading reports as PDFs.</p>
-      <p><code>React</code> <code>Docker</code> <code>Node.js</code></p>
-      <a href="https://github.com/dharshan-02/Evaluation-Platform"><b>View source</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/dharshan-02/Knowledge-Sharing"><img src="./assets/knowledge.svg" width="100%" alt="Knowledge Sharing Portal" /></a>
-      <p>Share resources with a team and use roles to control who can read, edit, and publish each resource.</p>
-      <p><code>React</code> <code>Node.js</code> <code>MongoDB</code></p>
-      <a href="https://github.com/dharshan-02/Knowledge-Sharing"><b>View source</b></a>
-    </td>
-  </tr>
-</table>
-
-## Tech stack
+## <img src="./assets/projects.svg" width="24" alt="" /> Selected projects
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,java,c,react,nodejs,express,spring,mongodb,postgres,mysql,redis,git,docker,linux,aws&amp;perline=8" width="540" alt="TypeScript, JavaScript, Java, C, React, Node.js, Express, Spring, MongoDB, PostgreSQL, MySQL, Redis, Git, Docker, Linux, AWS" />
+  <a href="https://github.com/dharshan-02/SNH-26---STATE-SYNC"><img src="./assets/continuity.svg" width="399" alt="ContinuityOS — An offline workspace that keeps both versions when edits conflict across devices. React, IndexedDB and PostgreSQL." /></a>
+  <a href="https://github.com/dharshan-02/TracePilot"><img src="./assets/trace.svg" width="399" alt="TracePilot — Finds files affected by a pull request and recommends tests. TypeScript, Node.js and MongoDB." /></a>
+  <a href="https://github.com/dharshan-02/Evaluation-Platform"><img src="./assets/grade.svg" width="399" alt="Automated Student Evaluation Hub — Grades code in containers, checks for similar solutions and exports PDF reports. React, Docker and Node.js." /></a>
+  <a href="https://github.com/dharshan-02/Knowledge-Sharing"><img src="./assets/library.svg" width="399" alt="Knowledge Sharing Portal — A shared resource library with role-based publishing. React, Node.js and MongoDB." /></a>
 </p>
 
-<details>
-  <summary><b>How I use these tools</b></summary>
+<p align="center">
+  <a href="https://snh-26-state-sync.vercel.app/"><img src="./assets/demo1.svg" width="41%" alt="Try ContinuityOS" /></a>
+  <a href="https://tracepilot-ks.vercel.app/"><img src="./assets/demo2.svg" width="41%" alt="Try TracePilot" /></a>
+</p>
 
-- **Web apps** · React and TypeScript for interfaces, IndexedDB for offline storage.
-- **APIs** · Node.js and Express for web services, Java and Spring Boot for backend development.
-- **Data** · PostgreSQL for workspace snapshots and MongoDB for code review reports.
-- **Testing** · Docker for isolated code execution and Postman for API checks.
+## <img src="./assets/stack.svg" width="24" alt="" /> Tech stack
+
+<picture>
+  <source media="(max-width: 720px)" srcset="./assets/tools-mobile.svg" />
+  <img src="./assets/tools.svg" width="100%" alt="Languages — TypeScript, JavaScript, Java and C. Web and APIs — React, Node.js, Express and Spring Boot. Data — PostgreSQL, MongoDB, MySQL, Redis and IndexedDB. Tools and cloud — Git, Docker, Linux, Postman, AWS and Google Cloud." />
+</picture>
+
+<details>
+  <summary><b>How offline sync works in ContinuityOS</b></summary>
+
+1. **Save locally.** The editor stores a snapshot in IndexedDB with the latest edits, active tab, and scroll position.
+2. **Reconnect.** When the browser comes back online, it sends queued changes to the Express API.
+3. **Check versions.** The API compares each change with the version in PostgreSQL. If another device has saved a newer version, the workspace keeps both for review.
+
+[Explore the implementation](https://github.com/dharshan-02/SNH-26---STATE-SYNC)
 
 </details>
 
-## GitHub activity
+## <img src="./assets/pulse.svg" width="24" alt="" /> GitHub activity
 
-<img src="./assets/activity.svg" width="100%" alt="Contribution total, current and longest streaks over the past year, and a graph of daily contributions for the last 30 days" />
+<picture>
+  <source media="(max-width: 720px)" srcset="./assets/activity-mobile.svg" />
+  <img src="./assets/activity.svg" width="100%" alt="Contribution total, current and longest streaks over the past year, and a graph of daily contributions for the last 30 days" />
+</picture>
 
 <p align="center">
-  Interested in offline sync or developer tools? <a href="https://www.linkedin.com/in/02-dharshan/"><b>Connect on LinkedIn</b></a>
+  Building an offline-first app or a developer tool? <a href="https://www.linkedin.com/in/02-dharshan/"><b>Let's talk on LinkedIn.</b></a>
 </p>
 
 <picture>

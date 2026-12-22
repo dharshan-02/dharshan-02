@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="770" height="582" viewBox="0 0 770 582" role="img" font-family="Arial,sans-serif"><title>Knowledge Portal — Gives teams a shared library with different permissions for readers and publishers.</title>
+<defs><clipPath id="edge"><rect width="770" height="582" rx="28"/></clipPath>
+<linearGradient id="back" x2=".35" y2="1"><stop offset="0" stop-color="#1b1c21" stop-opacity="1"/><stop offset="1" stop-color="#0b0d12" stop-opacity="1"/></linearGradient><linearGradient id="plate" x2="1" y2=".6"><stop offset="0" stop-color="#555259" stop-opacity="1"/><stop offset="0.5" stop-color="#292932" stop-opacity="1"/><stop offset="1" stop-color="#14141b" stop-opacity="1"/></linearGradient><linearGradient id="front" ><stop offset="0" stop-color="#121219" stop-opacity="1"/><stop offset="0.49" stop-color="#575158" stop-opacity="1"/><stop offset="0.51" stop-color="#16171e" stop-opacity="1"/><stop offset="1" stop-color="#08090e" stop-opacity="1"/></linearGradient><linearGradient id="hot" x2="1" y2=".9"><stop offset="0" stop-color="#ffb78b" stop-opacity="1"/><stop offset="0.3" stop-color="#ff6750" stop-opacity="1"/><stop offset="1" stop-color="#d91d13" stop-opacity="1"/></linearGradient><linearGradient id="edgeFire" ><stop offset="0" stop-color="#ac130f" stop-opacity="1"/><stop offset="0.48" stop-color="#ff5844" stop-opacity="1"/><stop offset="0.5" stop-color="#bc1a0e" stop-opacity="1"/><stop offset="1" stop-color="#ff4022" stop-opacity="1"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#fc371f" stop-opacity=".53"/><stop offset="1" stop-color="#fc371f" stop-opacity="0"/></radialGradient>
+<pattern id="net" width="88" height="40" patternUnits="userSpaceOnUse"><path d="M0 20L44 0 88 20 44 40Z" fill="none" stroke="#65636b" stroke-width="1.2"/><circle cx="44" r="3" fill="#88838a"/></pattern>
+<linearGradient id="fade" x2="0" y2="1"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".46" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="m"><rect width="770" height="300" fill="url(#fade)"/></mask>
+</defs><g clip-path="url(#edge)"><rect width="770" height="582" fill="url(#back)"/>
+<rect width="770" height="300" mask="url(#m)" fill="url(#net)" opacity=".35"/>
+<ellipse cx="385" cy="171" rx="344" ry="180" fill="url(#glow)"/>
+<g transform="translate(385 191) scale(1)"><path d="M-156 0v14L0 84 156 14V0Z" fill="url(#front)" stroke="#84828b" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M-156 0L0 -70 156 0 0 70Z" fill="url(#plate)" stroke="#a29da1" stroke-width="2.4" stroke-linejoin="round"/>
+<path fill="none" d="M0 70v14" stroke="#84828b" stroke-width="2" opacity="1"/></g><ellipse cx="385" cy="171" rx="216" ry="112" fill="url(#glow)"/><g transform="translate(385 158) scale(1)"><path d="M-158 0v12L0 83 158 12V0Z" fill="url(#edgeFire)" stroke="#ff7e5f" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M-158 0L0 -71 158 0 0 71Z" fill="url(#hot)" stroke="#ffc9ac" stroke-width="2.4" stroke-linejoin="round"/>
+<path fill="none" d="M0 71v12" stroke="#ff7e5f" stroke-width="2" opacity="1"/></g>
+<g transform="translate(385 176)" stroke-linejoin="round">
+<g transform="scale(-1 1)">
+<path d="M0 45Q64 0 151-3L151-23 0 19Z" fill="url(#front)" stroke="#a49a99" stroke-width="2"/>
+<path d="M0 31Q63-22 146-23L146-114Q58-111 0-61Z" fill="url(#plate)" stroke="#f2d7c8" stroke-width="2.3"/>
+<path fill="none" d="M22 -46q49-32 102-40" stroke="#ff7c5b" stroke-width="5" opacity="1"/><path fill="none" d="M22 -30q49-32 102-40" stroke="#ae9e9e" stroke-width="2.5" opacity="1"/><path fill="none" d="M22 -14q49-32 102-40" stroke="#ae9e9e" stroke-width="2.5" opacity="1"/><path fill="none" d="M22 2q49-32 102-40" stroke="#ae9e9e" stroke-width="2.5" opacity="1"/></g><g transform="scale(1 1)">
+<path d="M0 45Q64 0 151-3L151-23 0 19Z" fill="url(#front)" stroke="#a49a99" stroke-width="2"/>
+<path d="M0 31Q63-22 146-23L146-114Q58-111 0-61Z" fill="url(#plate)" stroke="#f2d7c8" stroke-width="2.3"/>
+<path fill="none" d="M22 -46q49-32 102-40" stroke="#ff7c5b" stroke-width="5" opacity="1"/><path fill="none" d="M22 -30q49-32 102-40" stroke="#ae9e9e" stroke-width="2.5" opacity="1"/><path fill="none" d="M22 -14q49-32 102-40" stroke="#ae9e9e" stroke-width="2.5" opacity="1"/><path fill="none" d="M22 2q49-32 102-40" stroke="#ae9e9e" stroke-width="2.5" opacity="1"/></g>
+<path fill="#ff4730" d="M66 -29l18-6v51L76 11 66 23Z" /></g>
+<text x="39" y="56" font-size="25" fill="#ff5943" font-weight="bold" font-family="monospace">04</text>
+<path fill="none" d="M84 48h48" stroke="#9c5348" stroke-width="2" opacity="1"/>
+<circle cx="706" cy="58" r="30" fill="#19191f" stroke="#61575b" stroke-width="2"/>
+<path fill="none" d="M695 69l22-22m-21 0h21v21" stroke="#fff7ec" stroke-width="3" opacity="1"/>
+<text x="40" y="312" font-size="22" fill="#ff7763" font-weight="bold" letter-spacing="4">PUBLISHING</text>
+<text x="38" y="384" font-size="69" fill="#fff7ec" font-family="Georgia,Times New Roman,serif" letter-spacing="-2">Knowledge Portal</text>
+<text x="41" y="434" font-size="31" fill="#dddce1" >Gives teams a shared library with different</text><text x="41" y="472" font-size="31" fill="#dddce1" >permissions for readers and publishers.</text>
+<path fill="none" d="M42 506H728" stroke="#37353d" stroke-width="2" opacity="1"/>
+<text x="42" y="550" font-size="25" fill="#e6dbd4" font-family="Consolas,monospace" xml:space="preserve">React    /    Node.js    /    MongoDB</text>
+<rect x="1" y="1" width="768" height="580" rx="27" fill="none" stroke="#454046" stroke-width="2"/></g></svg>
