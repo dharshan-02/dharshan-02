@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="119" viewBox="0 0 400 119" font-family="Arial,sans-serif" role="img"><title>Evaluation Hub. Run code in containers and export grading reports as PDFs. Docker   ·   Node.js.</title>
+
+ 
+ <defs>
+ <linearGradient id="night" x2="1" y2=".2"><stop stop-color="#141d39"/><stop offset=".62" stop-color="#0e152a"/><stop offset="1" stop-color="#10162b"/></linearGradient>
+ <linearGradient id="gem" x2=".25" y2="1"><stop stop-color="#e2a5ff"/><stop offset="1" stop-color="#a149de"/></linearGradient>
+ <linearGradient id="sweep" x2="0" y2="1"><stop stop-color="#e2a5ff" stop-opacity="0"/><stop offset=".5" stop-color="#e2a5ff" stop-opacity=".85"/><stop offset="1" stop-color="#e2a5ff" stop-opacity="0"/></linearGradient>
+ <linearGradient id="stroke"><stop stop-color="#e2a5ff" stop-opacity=".5"/><stop offset=".3" stop-color="#2b3b64"/><stop offset="1" stop-color="#2a3858"/></linearGradient>
+ <radialGradient id="pool"><stop stop-color="#a149de" stop-opacity=".5"/><stop offset="1" stop-color="#a149de" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="3" cy="2" r=".82" fill="#e2a5ff" opacity=".22"/></pattern>
+ <clipPath id="edge"><rect x=".6" y="1.6" rx="13" width="398.8" height="115.8"/></clipPath>
+ </defs>
+ <rect x=".6" y="1.6" rx="13" width="398.8" height="115.8" fill="url(#night)" stroke="url(#stroke)"/>
+ <g clip-path="url(#edge)">
+ <ellipse class="glow" cx="32" cy="59.5" rx="60" ry="85" fill="url(#pool)" style="animation-delay:-2.7s"/>
+ <rect x="0" y="1" width="65" height="119" fill="url(#grid)"/>
+ <g transform="translate(35 59.5) scale(0.88)"><g transform="translate(0 17)"><rect x="-23" y="-14" width="5.7" rx="2.85" height="14" class="tick" fill="url(#gem)" style="animation-delay:-0s"/><rect x="-14.8" y="-26" width="5.7" rx="2.85" height="26" class="tick" fill="url(#gem)" style="animation-delay:-0.38s"/><rect x="-6.600000000000001" y="-37" width="5.7" rx="2.85" height="37" class="tick" fill="url(#gem)" style="animation-delay:-0.76s"/><rect x="1.5999999999999979" y="-23" width="5.7" rx="2.85" height="23" class="tick" fill="url(#gem)" style="animation-delay:-1.1400000000000001s"/><rect x="9.799999999999997" y="-32" width="5.7" rx="2.85" height="32" class="tick" fill="url(#gem)" style="animation-delay:-1.52s"/><rect x="18" y="-17" width="5.7" rx="2.85" height="17" class="tick" fill="url(#gem)" style="animation-delay:-1.9s"/></g><path d="M-25 22H25" stroke="#e2a5ff" stroke-width="1.8" opacity=".7"/></g>
+ </g>
+ <text x="75" y="31" fill="#f6f8ff" font-size="20" font-weight="700" letter-spacing="-.44">Evaluation Hub</text>
+ <text x="75" y="54" fill="#e2a5ff" font-size="14" font-weight="500" xml:space="preserve">Docker  ·  Node.js</text>
+ <text x="75" y="80" fill="#cbd6ea" font-size="16" font-weight="400" >Run code in containers and export</text><text x="75" y="100" fill="#cbd6ea" font-size="16" font-weight="400" >grading reports as PDFs.</text>
+ <path transform="translate(378 24) scale(1)" d="M-5 5 5-5M-4-5H5V4" stroke="#e2a5ff" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="1.8"/>
+ <text x="327" y="31" fill="#e2a5ff" font-size="13.6" font-weight="600" ></text>
+ </svg>

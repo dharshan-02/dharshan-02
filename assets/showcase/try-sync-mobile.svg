@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="52" height="119" viewBox="0 0 52 119" font-family="Arial,sans-serif" role="img"><title>Try ContinuityOS</title>
+<defs><linearGradient id="button" x2=".7" y2="1"><stop stop-color="#7443ec" stop-opacity=".32"/><stop offset="1" stop-color="#7443ec" stop-opacity=".09"/></linearGradient></defs>
+ <rect x="3" y="1.6" width="48.4" height="115.8" rx="12" fill="#0e152a"/>
+ <rect x="3" y="1.6" width="48.4" height="115.8" rx="12" fill="url(#button)" stroke="#ad98ff" stroke-opacity=".45"/>
+ <path transform="translate(28 48)" d="M-5-7Q-5-9-3-8L8-1Q10 0 8 1L-3 8Q-5 9-5 7Z" fill="#ad98ff"/>
+ <text x="28" y="78" fill="#eef6ff" font-size="13.5" font-weight="600" text-anchor="middle">Demo</text></svg>

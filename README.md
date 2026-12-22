@@ -8,27 +8,18 @@
 </p>
 
 <p align="center">
-  I build <strong>offline-first apps</strong>, <strong>developer tools</strong>, and <strong>AI that checks its sources</strong>.
-</p>
-
-<p align="center">
-  <a href="https://dharshann.vercel.app/"><img src="./assets/aurora/nav-site.svg" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/02-dharshan/"><img src="./assets/aurora/nav-network.svg" alt="LinkedIn" /></a>
-  <a href="https://github.com/dharshan-02?tab=repositories"><img src="./assets/aurora/nav-source.svg" alt="Repositories" /></a>
+  <sub>I build <strong>offline-first apps</strong>, developer tools, and AI that checks its sources.</sub><br />
+  <a href="https://dharshann.vercel.app/"><img src="./assets/showcase/link-site.svg" alt="Portfolio" /></a><a href="https://www.linkedin.com/in/02-dharshan/"><img src="./assets/showcase/link-network.svg" alt="LinkedIn" /></a><a href="https://github.com/dharshan-02?tab=repositories"><img src="./assets/showcase/link-source.svg" alt="Repositories" /></a>
 </p>
 
 ### Selected projects
 
 <p align="center">
-  <picture><source media="(max-width: 1190px) and (prefers-reduced-motion: reduce)" srcset="./assets/aurora/card-ragshield-mobile-still.svg" /><source media="(max-width: 1190px)" srcset="./assets/aurora/card-ragshield-mobile.svg" /><source media="(prefers-reduced-motion: reduce)" srcset="./assets/aurora/card-ragshield-still.svg" /><img src="./assets/aurora/card-ragshield.svg" alt="RAGShield — AI security · Private repository. Screens prompts for hidden instructions and flags conflicting sources before answering. Python · FastAPI · Next.js · Qdrant." /></picture><br />
-  <a href="https://github.com/dharshan-02/SNH-26---STATE-SYNC"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/aurora/card-continuity-still.svg" /><img src="./assets/aurora/card-continuity.svg" alt="ContinuityOS. Work offline and compare conflicting edits when you reconnect. React · IndexedDB." /></picture></a>
-  <a href="https://github.com/dharshan-02/TracePilot"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/aurora/card-trace-still.svg" /><img src="./assets/aurora/card-trace.svg" alt="TracePilot. Follow imports to see which files a pull request affects and what to test. TypeScript · Node.js." /></picture></a><br />
-  <a href="https://github.com/dharshan-02/Evaluation-Platform"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/aurora/card-evaluation-still.svg" /><img src="./assets/aurora/card-evaluation.svg" alt="Evaluation Hub. Run code in isolated containers and export grading reports as PDFs. Docker · Node.js." /></picture></a>
-  <a href="https://github.com/dharshan-02/Knowledge-Sharing"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/aurora/card-knowledge-still.svg" /><img src="./assets/aurora/card-knowledge.svg" alt="Knowledge Portal. Share resources in a team library and choose who can publish. React · MongoDB." /></picture></a>
-</p>
-
-<p align="center">
-  <strong>Demos</strong> · <a href="https://snh-26-state-sync.vercel.app/">ContinuityOS ↗</a> · <a href="https://tracepilot-ks.vercel.app/">TracePilot ↗</a>
+  <picture><source media="(max-width: 960px) and (prefers-reduced-motion: reduce)" srcset="./assets/showcase/row-rag-mobile-still.svg" /><source media="(max-width: 960px)" srcset="./assets/showcase/row-rag-mobile.svg" /><source media="(prefers-reduced-motion: reduce)" srcset="./assets/showcase/row-rag-still.svg" /><img width="100%" src="./assets/showcase/row-rag.svg" alt="RAGShield — AI security · Private repository. Checks for hidden instructions and conflicting sources before answering. Python · FastAPI · Next.js · Qdrant." /></picture><br />
+  <a href="https://github.com/dharshan-02/SNH-26---STATE-SYNC"><picture><source media="(max-width: 960px) and (prefers-reduced-motion: reduce)" srcset="./assets/showcase/row-sync-mobile-still.svg" /><source media="(max-width: 960px)" srcset="./assets/showcase/row-sync-mobile.svg" /><source media="(prefers-reduced-motion: reduce)" srcset="./assets/showcase/row-sync-still.svg" /><img width="87%" src="./assets/showcase/row-sync.svg" alt="ContinuityOS. Work offline and compare edits when you reconnect. React · IndexedDB." /></picture></a><a href="https://snh-26-state-sync.vercel.app/"><picture><source media="(max-width: 960px)" srcset="./assets/showcase/try-sync-mobile.svg" /><img width="13%" src="./assets/showcase/try-sync.svg" alt="Try the ContinuityOS demo" /></picture></a><br />
+  <a href="https://github.com/dharshan-02/TracePilot"><picture><source media="(max-width: 960px) and (prefers-reduced-motion: reduce)" srcset="./assets/showcase/row-trace-mobile-still.svg" /><source media="(max-width: 960px)" srcset="./assets/showcase/row-trace-mobile.svg" /><source media="(prefers-reduced-motion: reduce)" srcset="./assets/showcase/row-trace-still.svg" /><img width="87%" src="./assets/showcase/row-trace.svg" alt="TracePilot. Trace a pull request’s impact and see which files to test. TypeScript · Node.js." /></picture></a><a href="https://tracepilot-ks.vercel.app/"><picture><source media="(max-width: 960px)" srcset="./assets/showcase/try-trace-mobile.svg" /><img width="13%" src="./assets/showcase/try-trace.svg" alt="Try the TracePilot demo" /></picture></a><br />
+  <a href="https://github.com/dharshan-02/Evaluation-Platform"><picture><source media="(max-width: 960px) and (prefers-reduced-motion: reduce)" srcset="./assets/showcase/row-judge-mobile-still.svg" /><source media="(max-width: 960px)" srcset="./assets/showcase/row-judge-mobile.svg" /><source media="(prefers-reduced-motion: reduce)" srcset="./assets/showcase/row-judge-still.svg" /><img width="100%" src="./assets/showcase/row-judge.svg" alt="Evaluation Hub. Run code in containers and export grading reports as PDFs. Docker · Node.js." /></picture></a><br />
+  <a href="https://github.com/dharshan-02/Knowledge-Sharing"><picture><source media="(max-width: 960px) and (prefers-reduced-motion: reduce)" srcset="./assets/showcase/row-library-mobile-still.svg" /><source media="(max-width: 960px)" srcset="./assets/showcase/row-library-mobile.svg" /><source media="(prefers-reduced-motion: reduce)" srcset="./assets/showcase/row-library-still.svg" /><img width="100%" src="./assets/showcase/row-library.svg" alt="Knowledge Portal. Share resources in a team library and choose who can publish. React · MongoDB." /></picture></a>
 </p>
 
 ### Tech stack
