@@ -19,21 +19,17 @@
 
 ### Selected projects
 
-**RAGShield** &nbsp; <sub>AI security · Private repository</sub>  
-Screens prompts for hidden instructions and flags conflicting sources before answering.  
-`Python` `FastAPI` `Next.js` `Qdrant`
+<p align="center">
+  <picture><source media="(max-width: 1190px) and (prefers-reduced-motion: reduce)" srcset="./assets/card-ragshield-mobile-still.svg" /><source media="(max-width: 1190px)" srcset="./assets/card-ragshield-mobile.svg" /><source media="(prefers-reduced-motion: reduce)" srcset="./assets/card-ragshield-still.svg" /><img src="./assets/card-ragshield.svg" alt="RAGShield — AI security · Private repository. Screens prompts for hidden instructions and flags conflicting sources before answering. Python · FastAPI · Next.js · Qdrant." /></picture><br />
+  <a href="https://github.com/dharshan-02/SNH-26---STATE-SYNC"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/card-continuity-still.svg" /><img src="./assets/card-continuity.svg" alt="ContinuityOS. Work offline and compare conflicting edits when you reconnect. React · IndexedDB." /></picture></a>
+  <a href="https://github.com/dharshan-02/TracePilot"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/card-trace-still.svg" /><img src="./assets/card-trace.svg" alt="TracePilot. Follow imports to see which files a pull request affects and what to test. TypeScript · Node.js." /></picture></a><br />
+  <a href="https://github.com/dharshan-02/Evaluation-Platform"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/card-evaluation-still.svg" /><img src="./assets/card-evaluation.svg" alt="Evaluation Hub. Run code in isolated containers and export grading reports as PDFs. Docker · Node.js." /></picture></a>
+  <a href="https://github.com/dharshan-02/Knowledge-Sharing"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/card-knowledge-still.svg" /><img src="./assets/card-knowledge.svg" alt="Knowledge Portal. Share resources in a team library and choose who can publish. React · MongoDB." /></picture></a>
+</p>
 
-**[ContinuityOS](https://github.com/dharshan-02/SNH-26---STATE-SYNC)** &nbsp; <sub>React · IndexedDB &nbsp; / &nbsp; [Demo](https://snh-26-state-sync.vercel.app/)</sub>  
-Work offline and compare conflicting edits when you reconnect.
-
-**[TracePilot](https://github.com/dharshan-02/TracePilot)** &nbsp; <sub>TypeScript · Node.js &nbsp; / &nbsp; [Demo](https://tracepilot-ks.vercel.app/)</sub>  
-Follow imports to see which files a pull request affects and what to test.
-
-**[Evaluation Hub](https://github.com/dharshan-02/Evaluation-Platform)** &nbsp; <sub>Docker · Node.js</sub>  
-Run code in isolated containers and export grading reports as PDFs.
-
-**[Knowledge Portal](https://github.com/dharshan-02/Knowledge-Sharing)** &nbsp; <sub>React · MongoDB</sub>  
-Share resources in a team library and choose who can publish.
+<p align="center">
+  <strong>Demos</strong> · <a href="https://snh-26-state-sync.vercel.app/">ContinuityOS ↗</a> · <a href="https://tracepilot-ks.vercel.app/">TracePilot ↗</a>
+</p>
 
 ### Tech stack
 
@@ -55,3 +51,4 @@ Share resources in a team library and choose who can publish.
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/calendar.svg" />
   <img src="./assets/snake.svg" width="100%" alt="A red snake collects the active days on my GitHub contribution calendar" />
 </picture>
+

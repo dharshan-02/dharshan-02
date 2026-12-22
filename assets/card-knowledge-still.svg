@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="158" viewBox="0 0 412 158" font-family="Arial, sans-serif" role="img">
+<title>Knowledge Portal. Share resources in a team library and choose who can publish. React · MongoDB.</title>
+
+<defs>
+<linearGradient id="paper" x2="1" y2=".72"><stop stop-color="#1d1b21"/><stop offset="1" stop-color="#101117"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#ff5638" stop-opacity="0"/><stop offset=".66" stop-color="#ff5835"/><stop offset=".82" stop-color="#ffb188"/><stop offset="1" stop-color="#ff7357" stop-opacity="0"/></linearGradient>
+<radialGradient id="ember"><stop stop-color="#e33619" stop-opacity=".35"/><stop offset="1" stop-color="#c52f19" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1" fill="#fa8e70" opacity=".19"/></pattern>
+<clipPath id="mask"><rect x="3.5" y="4.5" width="405" height="149" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#mask)">
+<rect width="100%" height="100%" fill="url(#paper)"/>
+<ellipse class="glow" cx="34" cy="10" rx="130" ry="98" fill="url(#ember)" opacity=".55" style="animation-delay:-2.68s"/>
+
+<g transform="translate(39 36)"><rect x="-17" y="-17" width="34" height="34" rx="10" fill="#ff573e" fill-opacity=".09" stroke="#ff765c" stroke-opacity=".23"/><g stroke="#ff775e" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0-7Q-6-11-13-10V8Q-6 7 0 11Q6 7 13 8V-10Q6-11 0-7V11"/><path class="leaf" d="M0 10V-7L10-12V5Z" fill="#552820" stroke-width="1.6"/></g></g>
+<text x="66" y="43" font-size="21" font-weight="bold" letter-spacing="-.6" fill="#fff5ee">Knowledge Portal</text>
+<path d="M371 41l12-12m-11 0h11v11" fill="none" stroke="#eeb4aa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="23" y="77" font-size="16" fill="#d6d4da">Share resources in a team library and choose</text><text x="23" y="97" font-size="16" fill="#d6d4da">who can publish.</text>
+<g transform="translate(23 111)"><rect x=".5" y=".5" width="71" height="25" rx="8" fill="#ffffff" fill-opacity=".048" stroke="#ffffff" stroke-opacity=".098"/><circle cx="13" cy="13" r="3.3" fill="#5ae0ff"/><text x="23" y="17.8" fill="#e5e3e6" font-size="13.6">React</text></g><g transform="translate(102 111)"><rect x=".5" y=".5" width="98" height="25" rx="8" fill="#ffffff" fill-opacity=".048" stroke="#ffffff" stroke-opacity=".098"/><circle cx="13" cy="13" r="3.3" fill="#64ce75"/><text x="23" y="17.8" fill="#e5e3e6" font-size="13.6">MongoDB</text></g>
+</g>
+<rect x="3.5" y="4.5" width="405" height="149" rx="16" fill="none" stroke="#45353a"/>
+<g clip-path="url(#mask)"><g transform="scale(1 1)"><rect x="8" y="4" width="142" height="2.5" fill="url(#edge)" class="gleam" style="animation-delay:-6.42s"/></g></g>
+</svg>
