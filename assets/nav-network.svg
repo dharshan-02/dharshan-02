@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="32" viewBox="0 0 84 32" role="img">
+ <title>LinkedIn</title>
+ <defs><linearGradient id="paint" x2="1" y2="1"><stop stop-color="#29242a"/><stop offset="1" stop-color="#111116"/></linearGradient></defs>
+ <rect x=".5" y=".5" width="83" height="31" rx="15.5" fill="url(#paint)" stroke="#514348"/>
+ <g transform="translate(16 16) scale(.84)"><path d="M-6-2v9M-6-7v1M-1-2v9M-1 2C-1-3 6-4 6 1V7" fill="none" stroke="#ff7057" stroke-linecap="round" stroke-width="2.9"/></g>
+ <text x="28" y="20.4" font-family="Arial,sans-serif" font-size="12.2" font-weight="bold" fill="#fff8f1">LinkedIn</text>
+ </svg>
