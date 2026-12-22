@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="580" height="210" viewBox="0 0 580 210" role="img" aria-label="TracePilot — CODE REVIEW">
+<defs><clipPath id="edge"><rect width="580" height="210" rx="22"/></clipPath>
+<linearGradient id="space" x2="1" y2=".6"><stop offset="0" stop-color="#100f28" stop-opacity="1"/><stop offset="0.5" stop-color="#1c183a" stop-opacity="1"/><stop offset="1" stop-color="#5b45a3" stop-opacity="1"/></linearGradient><linearGradient id="light" x2="1" y2="1"><stop offset="0" stop-color="#c3b0ff" stop-opacity="1"/><stop offset="1" stop-color="#5b45a3" stop-opacity="1"/></linearGradient></defs>
+<g clip-path="url(#edge)">
+<rect width="580" height="210" fill="url(#space)"/>
+ <g opacity=".45"><g class="star t0" fill="#ffcfaa"><path d="M356 104h.1M518 128h.1M305 171h.1M551 29h.1M446 150h.1M575 90h.1M148 159h.1M19 140h.1M319 135h.1M106 45h.1M37 54h.1M443 14h.1M578 55h.1M208 5h.1M577 47h.1" stroke="currentColor" color="#ffc9a9" stroke-width="1.3" stroke-linecap="round"/></g><g class="star t1" fill="#fbecfb"><path d="M35 120h.1M382 138h.1M233 165h.1M374 52h.1M383 14h.1M439 197h.1M518 0h.1M35 43h.1M215 67h.1M566 187h.1M270 117h.1M378 7h.1M185 162h.1M3 108h.1M378 58h.1" stroke="currentColor" color="#f2d1ff" stroke-width="1.9" stroke-linecap="round"/></g><g class="star t2" fill="#fff"><path d="M55 157h.1M363 57h.1M318 63h.1M474 2h.1M326 83h.1M164 77h.1M227 152h.1M276 145h.1M272 66h.1M265 0h.1M128 127h.1M86 86h.1M260 26h.1M92 0h.1M58 167h.1" stroke="currentColor" color="#fff" stroke-width="2.6" stroke-linecap="round"/></g></g>
+ <g opacity=".27" fill="none" stroke="#c3b0ff"><circle cx="467" cy="105" r="109"/><circle cx="467" cy="105" r="140"/></g>
+ <path d="M0 -10Q1 -1 8 0Q1 1 0 10Q-1 1 -8 0Q-1 -1 0 -10" fill="#c3b0ff" transform="translate(39 58) scale(1.35)"/>
+ <text x="64" y="65" fill="#c3b0ff" font-family="monospace" font-size="20" font-weight="bold" letter-spacing="3">CODE REVIEW</text>
+ <text x="26" y="139" fill="#fff6f1" font-family="Arial,sans-serif" font-weight="bold" font-size="52" letter-spacing="-2" textLength="226" lengthAdjust="spacingAndGlyphs">TracePilot</text><g fill="none" stroke="#d5c6ff" stroke-width="3">
+ <path d="M367 110H550M389 110C435 110 417 53 459 53H515M422 110C482 110 448 164 506 164H543"/>
+ <circle cx="368" cy="110" r="9" fill="#382f69"/><circle cx="460" cy="53" r="9" fill="#382f69"/><circle cx="515" cy="53" r="9" fill="#382f69"/><circle cx="440" cy="110" r="16" fill="#ffbc81"/><circle cx="512" cy="110" r="9" fill="#382f69"/><circle cx="506" cy="164" r="9" fill="#382f69"/><circle cx="541" cy="164" r="9" fill="#382f69"/>
+ <circle cx="440" cy="110" r="29" stroke="#ffb591" opacity=".52" stroke-width="1"/>
+ </g>
+</g></svg>
