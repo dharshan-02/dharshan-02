@@ -23,24 +23,24 @@
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/dharshan-02/SNH-26---STATE-SYNC">ContinuityOS</a></strong><br />
-      Sync offline edits and resolve version conflicts.<br />
-      <sub>React · IndexedDB &nbsp; · &nbsp; <a href="https://snh-26-state-sync.vercel.app/">Demo</a></sub>
+      Keep working offline and review both versions when edits conflict.<br />
+      <sub>React · IndexedDB · <a href="https://snh-26-state-sync.vercel.app/">Demo</a></sub>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/dharshan-02/TracePilot">TracePilot</a></strong><br />
-      Find tests for files affected by a pull request.<br />
-      <sub>TypeScript · Node.js &nbsp; · &nbsp; <a href="https://tracepilot-ks.vercel.app/">Demo</a></sub>
+      Follow imports to see which files a pull request affects and what to test.<br />
+      <sub>TypeScript · Node.js · <a href="https://tracepilot-ks.vercel.app/">Demo</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/dharshan-02/Evaluation-Platform">Evaluation Hub</a></strong><br />
-      Grade code in containers and export PDF reports.<br />
+      Run code in isolated containers and export grading reports as PDFs.<br />
       <sub>Docker · Node.js</sub>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/dharshan-02/Knowledge-Sharing">Knowledge Portal</a></strong><br />
-      Manage who can publish shared resources.<br />
+      Share resources in a team library and control who can publish them.<br />
       <sub>React · MongoDB</sub>
     </td>
   </tr>
