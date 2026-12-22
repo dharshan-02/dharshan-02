@@ -28,47 +28,69 @@ for (const [i,day] of days.entries()) {
 const fmt=(d,year=false)=>new Date(d.date).toLocaleDateString('en-GB',{timeZone:'UTC',day:'numeric',month:'short',year:year?'numeric':undefined})
 const period=fmt(days[0],true)+' – '+fmt(days.at(-1),true)
 const duration=n=>n+(n===1?' day':' days')
-// A compact summary plus the last 30 daily counts. Both layouts use the same data.
+// The statistics cover GitHub's displayed contribution year. The bars show 30 daily counts.
 const recent=days.slice(-30)
+const monthly=recent.reduce((sum,d)=>sum+d.count,0)
+const active=days.filter(d=>d.count>0).length
 const peak=Math.max(...recent.map(d=>d.count))
-const metrics=[['Contributions',total],['Current streak',duration(streak)],['Longest streak',duration(longest)]]
-const summary=metrics.map(([label,n])=>label+' '+n).join(', ')
-const text=(x,y,s,size,color='#e0d8d4',anchor='middle',weight=400)=>
-  `<text x="${x}" y="${y}" text-anchor="${anchor}" font-size="${size}" fill="${color}" font-weight="${weight}">${s}</text>`
-function chart(small){
-  const w=small?780:1170,h=small?316:186
-  const left=small?48:680,right=w-35,top=small?204:72,base=h-34
-  const dx=small?248:210, mid=small?w/2:324
-  const stats=metrics.map(([label,num],i)=>{
-    const x=mid+(i-1)*dx
-    return text(x,small?61:76,num,small?45:40,i===1?'#ff715b':'#fff7f0','middle',600)+
-      text(x,small?100:111,label,small?27:21)
+const firstPeak=recent.find(d=>d.count===peak)
+const scale=peak<5?Math.max(1,peak):5*Math.ceil(peak/5)
+const unit=n=>n===1?'contribution':'contributions'
+const metrics=[
+  ['Contributions',total,'M-18 0H-8M8 0H18M8 0A8 8 0 1 1-8 0A8 8 0 1 1 8 0'],
+  ['Active days',active,'M-14-11H14V15H-14ZM-14-3H14M-7-16V-7M7-16V-7M-6 5L-2 9 6 2'],
+  ['Current streak',streak,'M-1-17C7-12 5-4 8-3Q12-5 11-9C21 6 11 15 1 15C-9 15-17 6-11-5Q-11 0-7 1C-8-7 1-8-1-17ZM0 15Q-7 11 1 3Q8 10 3 15'],
+  ['Longest streak',longest,'M-18 12L-3-14 4-2 9-8 20 12ZM-10-2L-5 1 0-4 4-2']
+]
+const summary=metrics.map(([name,count],i)=>name+' '+(i>1?duration(count):count)).join(', ')
+const label=(x,y,s,size=20,fill='#e6dfdc',weight=400,anchor='start')=>
+  `<text x="${x}" y="${y}" font-size="${size}" text-anchor="${anchor}" font-weight="${weight}" fill="${fill}">${s}</text>`
+function draw(mobile){
+  const width=mobile?760:1200, height=mobile?505:405
+  const pad=mobile?26:39, center=width/2, step=(width-2*pad)/4
+  const row=mobile?219:171
+  const stats=metrics.map(([name,count,icon],i)=>{
+    const x=pad+step*(i+.5), y=mobile?53:55
+    const dividingLine=i?`<path d="M${x-step/2} 27v${row-94}" stroke="#493d3b" stroke-width="1.4"/>`:''
+    const highlight=i===2?'#ff7159':'#fff4e5'
+    const mark=`<g transform="translate(${mobile?x:x-92} ${mobile?33:y+8})" fill="none" stroke="#ff6650" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="${icon}"/></g>`
+    const number=label(mobile?x:x-53,mobile?104:y+12,i>1?duration(count):count, 42,highlight,600,mobile?'middle':'start')
+    return dividingLine+mark+number+label(mobile?x:x-53,mobile?144:98,name,mobile?23:22,'#e0d9d7',400,mobile?'middle':'start')
   }).join('\n')
-  const pts=recent.map((day,i)=>[Math.round(left+(right-left)*i/29),base-Math.round((base-top)*day.count/Math.max(1,peak))])
-  const curve='M'+pts.join(' L')
-  const marks=pts.map(([x,y],i)=>recent[i].count?`<circle cx="${x}" cy="${y}" r="${small?5:3.6}" fill="#ffb598"/>`:'').join('')
-  const divider=small?'M35 132H745':'M645 31V155'
-  const labelY=small?174:41
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" font-family="Arial,sans-serif" role="img">
-<title>${summary} · ${period}. Daily contributions over the last 30 days.</title>
+  const left=pad+45,right=width-pad,space=(right-left)/30
+  const baseline=height-49, top=row+(mobile?85:65)
+  const bars=recent.map(({count},i)=>{
+    const x=left+i*space, y=(baseline-top)*count/scale
+    const col=count===peak&&peak?'url(#peak)':'url(#bar)'
+    return `<rect x="${(x+.16*space).toFixed(1)}" y="${(baseline-Math.max(y,4)).toFixed(1)}" width="${(.68*space).toFixed(1)}" height="${Math.max(y,4).toFixed(1)}" rx="3" fill="${count?col:'#504449'}"/>`
+  }).join('\n')
+  const guides=[scale,0].map((v,i)=>{
+    const y=i?baseline:top
+    return `<path d="M${left} ${y}H${right}" stroke="#514145" stroke-dasharray="4 6"/>`+
+      label(left-13,y+6,v,mobile?21:18,'#b6a8a8',400,'end')
+  }).join('')
+  const dates=[0,7,14,21,29].map(i=>label(left+(i+.5)*space,height-15,fmt(recent[i]),mobile?22:18,'#c9bbba',400,i===29?'end':i===0?'start':'middle')).join('')
+  const peakLabel=peak?`Peak  ${peak}  ·  ${fmt(firstPeak)}`:'No contributions'
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" font-family="Arial,sans-serif" role="img">
+<title>${summary} from ${period}. ${monthly} ${unit(monthly)} in the past 30 days. ${peakLabel}.</title>
 <defs>
- <linearGradient id="ink" x2="1" y2=".2"><stop stop-color="#101217"/><stop offset=".6" stop-color="#19171c"/><stop offset="1" stop-color="#171015"/></linearGradient>
- <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ff4c30" stop-opacity=".52"/><stop offset="1" stop-color="#f43824" stop-opacity=".035"/></linearGradient>
+<linearGradient id="ink" x2="1" y2=".2"><stop stop-color="#101217"/><stop offset=".58" stop-color="#18171c"/><stop offset="1" stop-color="#160f13"/></linearGradient>
+<linearGradient id="bar" x2="0" y2="1"><stop stop-color="#ff7152"/><stop offset="1" stop-color="#c32419"/></linearGradient>
+<linearGradient id="peak" x2="0" y2="1"><stop stop-color="#ffdb98"/><stop offset="1" stop-color="#ff5532"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#f24b35" stop-opacity=".14"/><stop offset="1" stop-color="#ef3926" stop-opacity="0"/></radialGradient>
 </defs>
-<rect width="${w}" height="${h}" rx="19" fill="url(#ink)"/>
-<path d="${divider}" stroke="#483338" stroke-width="2"/>
+<rect width="${width}" height="${height}" rx="19" fill="url(#ink)"/>
+<ellipse cx="${center+step/2}" cy="${row/2-17}" rx="${step*.6}" ry="${row/2}" fill="url(#halo)"/>
 ${stats}
-${text(mid,small?0:151,small?'':period,18,'#bcb2b0')}
-${text(left,labelY,'Last 30 days',small?26:20,'#fff6f0','start',600)}
-${text(right,labelY,fmt(recent[0])+' – '+fmt(recent.at(-1),true),small?23:18,'#d3c5c1','end')}
-<path d="M${left} ${base}H${right}M${left} ${top}H${right}" stroke="#563431" stroke-dasharray="3 6"/>
-<path d="${curve}V${base}H${left}Z" fill="url(#sun)"/>
-<path d="${curve}" fill="none" stroke="#ff543b" stroke-width="${small?4:3}" stroke-linejoin="round"/>
-${marks}
+${label(center,row-16,"Past year   ·   "+period,mobile?22:18,"#c6b7b7",400,"middle")}
+<path d="M${pad} ${row}H${width-pad}" stroke="#493738"/>
+${label(pad,row+(mobile?47:36),`${monthly} ${unit(monthly)} in 30 days`,mobile?27:23,'#fff4eb',600)}
+${label(width-pad,row+(mobile?47:36),peakLabel,mobile?24:21,'#ffbb89',500,'end')}
+${guides}${bars}${dates}
 </svg>\n`
 }
-fs.writeFileSync('assets/trends.svg',chart(false))
-fs.writeFileSync('assets/trends-mobile.svg',chart(true))
+fs.writeFileSync('assets/insights.svg',draw(false))
+fs.writeFileSync('assets/insights-mobile.svg',draw(true))
 // Traverse each column once and clear active cells as the head arrives.
 const weeks=Math.ceil(days.length/7)
 const left=600-(weeks-1)*11

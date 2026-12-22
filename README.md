@@ -8,22 +8,43 @@
 </p>
 
 <p align="center">
-  <a href="https://dharshann.vercel.app/"><b>Portfolio</b></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/02-dharshan/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/dharshan-02?tab=repositories"><b>Repositories</b></a>
+  I build <strong>offline-first apps</strong> and tools that help developers <strong>review and test code</strong>.
 </p>
 
-<p align="center">I build offline-first web apps and tools that help developers review and test code.</p>
+<p align="center">
+  <a href="https://dharshann.vercel.app/"><img src="./assets/link-site.svg" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/02-dharshan/"><img src="./assets/link-network.svg" alt="LinkedIn" /></a>
+  <a href="https://github.com/dharshan-02?tab=repositories"><img src="./assets/link-source.svg" alt="Repositories" /></a>
+</p>
 
 ### Selected projects
 
-**[ContinuityOS](https://github.com/dharshan-02/SNH-26---STATE-SYNC)** — Preserves conflicting offline edits so you can review both versions. [Demo](https://snh-26-state-sync.vercel.app/)
-
-**[TracePilot](https://github.com/dharshan-02/TracePilot)** — Finds files affected by a pull request and suggests tests to run. [Demo](https://tracepilot-ks.vercel.app/)
-
-**[Evaluation Hub](https://github.com/dharshan-02/Evaluation-Platform)** — Grades code in isolated containers and generates PDF reports.
-
-**[Knowledge Portal](https://github.com/dharshan-02/Knowledge-Sharing)** — Gives teams a shared library with role-based publishing permissions.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/dharshan-02/SNH-26---STATE-SYNC">ContinuityOS</a></strong><br />
+      Sync offline edits and resolve version conflicts.<br />
+      <sub>React · IndexedDB &nbsp; · &nbsp; <a href="https://snh-26-state-sync.vercel.app/">Demo</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/dharshan-02/TracePilot">TracePilot</a></strong><br />
+      Find tests for files affected by a pull request.<br />
+      <sub>TypeScript · Node.js &nbsp; · &nbsp; <a href="https://tracepilot-ks.vercel.app/">Demo</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/dharshan-02/Evaluation-Platform">Evaluation Hub</a></strong><br />
+      Grade code in containers and export PDF reports.<br />
+      <sub>Docker · Node.js</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/dharshan-02/Knowledge-Sharing">Knowledge Portal</a></strong><br />
+      Manage who can publish shared resources.<br />
+      <sub>React · MongoDB</sub>
+    </td>
+  </tr>
+</table>
 
 ### Tech stack
 
@@ -37,8 +58,8 @@
 ### GitHub activity
 
 <picture>
-  <source media="(max-width: 720px)" srcset="./assets/trends-mobile.svg" />
-  <img src="./assets/trends.svg" width="100%" alt="Contributions and streaks for the past year, with daily contributions over the last 30 days" />
+  <source media="(max-width: 720px)" srcset="./assets/insights-mobile.svg" />
+  <img src="./assets/insights.svg" width="100%" alt="Contributions, active days, current and longest streaks over the past year. The bars show daily activity over the last 30 days." />
 </picture>
 
 <picture>
