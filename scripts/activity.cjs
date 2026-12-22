@@ -28,54 +28,47 @@ for (const [i,day] of days.entries()) {
 const fmt=(d,year=false)=>new Date(d.date).toLocaleDateString('en-GB',{timeZone:'UTC',day:'numeric',month:'short',year:year?'numeric':undefined})
 const period=fmt(days[0],true)+' – '+fmt(days.at(-1),true)
 const duration=n=>n+(n===1?' day':' days')
-// Share data and scale across both GitHub picture sizes.
-const month=days.slice(-30)
-const maximum=Math.max(1,...month.map(d=>d.count))
-const scale=2*Math.ceil(maximum/2)
-const text=(x,y,value,size,color='#fff6ed',anchor='start',weight=400,extra='')=>
-  `<text x="${x}" y="${y}" font-size="${size}" fill="${color}" text-anchor="${anchor}" font-weight="${weight}" ${extra}>${value}</text>`
+// A compact summary plus the last 30 daily counts. Both layouts use the same data.
+const recent=days.slice(-30)
+const peak=Math.max(...recent.map(d=>d.count))
 const metrics=[['Contributions',total],['Current streak',duration(streak)],['Longest streak',duration(longest)]]
 const summary=metrics.map(([label,n])=>label+' '+n).join(', ')
-function panel(mobile){
-  const width=mobile?770:1200, height=mobile?524:498
-  const margin=mobile?40:48, left=mobile?76:94, right=width-margin-10
-  const mid=width/2, spacing=mobile?248:391
-  const stats=metrics.map(([label,n],i)=>{
-    const x=mid+(i-1)*spacing
-    return text(x,mobile?84:93,n,mobile?52:67,i===1?'#ff664f':'#fff6e9','middle',400,'font-family="Georgia,Times New Roman,serif" letter-spacing="-1"')+
-      text(x,mobile?127:139,label,mobile?27:30,'#f2e6e0','middle')
+const text=(x,y,s,size,color='#e0d8d4',anchor='middle',weight=400)=>
+  `<text x="${x}" y="${y}" text-anchor="${anchor}" font-size="${size}" fill="${color}" font-weight="${weight}">${s}</text>`
+function chart(small){
+  const w=small?780:1170,h=small?316:186
+  const left=small?48:680,right=w-35,top=small?204:72,base=h-34
+  const dx=small?248:210, mid=small?w/2:324
+  const stats=metrics.map(([label,num],i)=>{
+    const x=mid+(i-1)*dx
+    return text(x,small?61:76,num,small?45:40,i===1?'#ff715b':'#fff7f0','middle',600)+
+      text(x,small?100:111,label,small?27:21)
   }).join('\n')
-  const axis=[scale,scale/2,0].map((value,i)=>{
-    const y=278+71*i
-    return `<path d="M${left} ${y}H${right}" stroke="#494046" stroke-dasharray="5 6"/>`+text(left-16,y+8,value,mobile?26:22,'#d2c9c9','end')
-  }).join('\n')
-  const points=month.map(({count},i)=>[Math.round(left+i*(right-left)/29),420-Math.round(142*count/scale)])
-  const line='M'+points.join(' L')
-  const marks=points.map(([x,y],i)=>`<circle cx="${x}" cy="${y}" r="${month[i].count?6.5:3}" fill="${month[i].count?'#ffbc91':'#ff715f'}"/>`).join('')
-  const labelY=mobile?218:233
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" font-family="Arial,sans-serif" role="img">
-<title>${summary} · ${period}</title>
+  const pts=recent.map((day,i)=>[Math.round(left+(right-left)*i/29),base-Math.round((base-top)*day.count/Math.max(1,peak))])
+  const curve='M'+pts.join(' L')
+  const marks=pts.map(([x,y],i)=>recent[i].count?`<circle cx="${x}" cy="${y}" r="${small?5:3.6}" fill="#ffb598"/>`:'').join('')
+  const divider=small?'M35 132H745':'M645 31V155'
+  const labelY=small?174:41
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" font-family="Arial,sans-serif" role="img">
+<title>${summary} · ${period}. Daily contributions over the last 30 days.</title>
 <defs>
-<linearGradient id="base" x2="0" y2="1"><stop stop-color="#1c1b20"/><stop offset="1" stop-color="#0c0e13"/></linearGradient>
-<radialGradient id="glow"><stop stop-color="#fe422f" stop-opacity=".20"/><stop offset="1" stop-color="#fe422f" stop-opacity="0"/></radialGradient>
-<linearGradient id="shade" x2="0" y2="1"><stop stop-color="#ff5837" stop-opacity=".64"/><stop offset="1" stop-color="#f32a20" stop-opacity=".08"/></linearGradient>
-<linearGradient id="stroke"><stop stop-color="#f03127"/><stop offset=".73" stop-color="#ff6650"/><stop offset="1" stop-color="#ffae76"/></linearGradient>
+ <linearGradient id="ink" x2="1" y2=".2"><stop stop-color="#101217"/><stop offset=".6" stop-color="#19171c"/><stop offset="1" stop-color="#171015"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ff4c30" stop-opacity=".52"/><stop offset="1" stop-color="#f43824" stop-opacity=".035"/></linearGradient>
 </defs>
-<rect width="${width}" height="${height}" rx="24" fill="url(#base)"/>
-<ellipse cx="${mid}" cy="90" rx="${spacing*.61}" ry="90" fill="url(#glow)"/>
+<rect width="${w}" height="${h}" rx="19" fill="url(#ink)"/>
+<path d="${divider}" stroke="#483338" stroke-width="2"/>
 ${stats}
-<path d="M${mid-spacing/2} 43V132M${mid+spacing/2} 43V132M${margin} ${labelY-54}H${width-margin}" stroke="#4b4143" stroke-width="2"/>
-${text(margin,labelY,'Daily contributions',31,'#fff6e9','start',700)}
-${text(width-margin,labelY,fmt(month[0])+' – '+fmt(month.at(-1),true),mobile?26:27,'#e1d6d2','end')}
-${axis}
-<path d="${line} V420H${left}Z" fill="url(#shade)"/>
-<path d="${line}" fill="none" stroke="url(#stroke)" stroke-width="5" stroke-linejoin="round"/>
+${text(mid,small?0:151,small?'':period,18,'#bcb2b0')}
+${text(left,labelY,'Last 30 days',small?26:20,'#fff6f0','start',600)}
+${text(right,labelY,fmt(recent[0])+' – '+fmt(recent.at(-1),true),small?23:18,'#d3c5c1','end')}
+<path d="M${left} ${base}H${right}M${left} ${top}H${right}" stroke="#563431" stroke-dasharray="3 6"/>
+<path d="${curve}V${base}H${left}Z" fill="url(#sun)"/>
+<path d="${curve}" fill="none" stroke="#ff543b" stroke-width="${small?4:3}" stroke-linejoin="round"/>
 ${marks}
-${text(mobile?mid:margin,mobile?482:469,'Streaks and total   /   '+period,mobile?26:23,'#c6bdbd',mobile?'middle':'start')}
 </svg>\n`
 }
-fs.writeFileSync('assets/activity.svg',panel(false))
-fs.writeFileSync('assets/activity-mobile.svg',panel(true))
+fs.writeFileSync('assets/trends.svg',chart(false))
+fs.writeFileSync('assets/trends-mobile.svg',chart(true))
 // Traverse each column once and clear active cells as the head arrives.
 const weeks=Math.ceil(days.length/7)
 const left=600-(weeks-1)*11

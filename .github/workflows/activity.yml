@@ -24,7 +24,7 @@ jobs:
           curl -fsSL --max-time 30 --retry 3 https://github.com/users/dharshan-02/contributions | node scripts/activity.cjs
       - name: Save changed images
         run: |
-          git add assets/activity.svg assets/activity-mobile.svg assets/calendar.svg assets/snake.svg
+          git add assets/trends.svg assets/trends-mobile.svg assets/calendar.svg assets/snake.svg
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

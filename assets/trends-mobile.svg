@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="316" viewBox="0 0 780 316" font-family="Arial,sans-serif" role="img">
+<title>Contributions 127, Current streak 1 day, Longest streak 4 days · 21 Dec 2025 – 22 Dec 2026. Daily contributions over the last 30 days.</title>
+<defs>
+ <linearGradient id="ink" x2="1" y2=".2"><stop stop-color="#101217"/><stop offset=".6" stop-color="#19171c"/><stop offset="1" stop-color="#171015"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ff4c30" stop-opacity=".52"/><stop offset="1" stop-color="#f43824" stop-opacity=".035"/></linearGradient>
+</defs>
+<rect width="780" height="316" rx="19" fill="url(#ink)"/>
+<path d="M35 132H745" stroke="#483338" stroke-width="2"/>
+<text x="142" y="61" text-anchor="middle" font-size="45" fill="#fff7f0" font-weight="600">127</text><text x="142" y="100" text-anchor="middle" font-size="27" fill="#e0d8d4" font-weight="400">Contributions</text>
+<text x="390" y="61" text-anchor="middle" font-size="45" fill="#ff715b" font-weight="600">1 day</text><text x="390" y="100" text-anchor="middle" font-size="27" fill="#e0d8d4" font-weight="400">Current streak</text>
+<text x="638" y="61" text-anchor="middle" font-size="45" fill="#fff7f0" font-weight="600">4 days</text><text x="638" y="100" text-anchor="middle" font-size="27" fill="#e0d8d4" font-weight="400">Longest streak</text>
+<text x="390" y="0" text-anchor="middle" font-size="18" fill="#bcb2b0" font-weight="400"></text>
+<text x="48" y="174" text-anchor="start" font-size="26" fill="#fff6f0" font-weight="600">Last 30 days</text>
+<text x="745" y="174" text-anchor="end" font-size="23" fill="#d3c5c1" font-weight="400">23 Nov – 22 Dec 2026</text>
+<path d="M48 282H745M48 204H745" stroke="#563431" stroke-dasharray="3 6"/>
+<path d="M48,282 L72,282 L96,282 L120,282 L144,282 L168,282 L192,282 L216,282 L240,282 L264,282 L288,274 L312,274 L336,282 L360,282 L384,282 L409,282 L433,282 L457,282 L481,282 L505,235 L529,214 L553,282 L577,274 L601,282 L625,282 L649,204 L673,246 L697,282 L721,282 L745,259V282H48Z" fill="url(#sun)"/>
+<path d="M48,282 L72,282 L96,282 L120,282 L144,282 L168,282 L192,282 L216,282 L240,282 L264,282 L288,274 L312,274 L336,282 L360,282 L384,282 L409,282 L433,282 L457,282 L481,282 L505,235 L529,214 L553,282 L577,274 L601,282 L625,282 L649,204 L673,246 L697,282 L721,282 L745,259" fill="none" stroke="#ff543b" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="288" cy="274" r="5" fill="#ffb598"/><circle cx="312" cy="274" r="5" fill="#ffb598"/><circle cx="505" cy="235" r="5" fill="#ffb598"/><circle cx="529" cy="214" r="5" fill="#ffb598"/><circle cx="577" cy="274" r="5" fill="#ffb598"/><circle cx="649" cy="204" r="5" fill="#ffb598"/><circle cx="673" cy="246" r="5" fill="#ffb598"/><circle cx="745" cy="259" r="5" fill="#ffb598"/>
+</svg>
