@@ -49,10 +49,10 @@
 ### Tech stack
 
 <picture>
-  <source media="(max-width: 720px) and (prefers-reduced-motion: reduce)" srcset="./assets/skills-mobile-still.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/skills-still.svg" />
-  <source media="(max-width: 720px)" srcset="./assets/skills-mobile.svg" />
-  <img src="./assets/skills.svg" width="100%" alt="Frontend — React, Bootstrap, Tailwind CSS, Flutter. Backend — Node.js, Express, Spring, Firebase. Databases — PostgreSQL, MySQL, MongoDB, Redis, IndexedDB. Tools — Git, Docker, Linux, Postman, AWS, Google Cloud. Languages — TypeScript, JavaScript, Java, Kotlin, C." />
+  <source media="(max-width: 720px) and (prefers-reduced-motion: reduce)" srcset="./assets/skills-set-mobile-still.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/skills-set-still.svg" />
+  <source media="(max-width: 720px)" srcset="./assets/skills-set-mobile.svg" />
+  <img src="./assets/skills-set.svg" width="100%" alt="Frontend — React, Bootstrap, Tailwind CSS, Flutter. Backend — Node.js, Express, Spring, Firebase. Databases — PostgreSQL, MySQL, MongoDB, Redis, IndexedDB. Tools — Git, GitHub, Docker, Linux, Postman, AWS, Google Cloud. Languages — TypeScript, JavaScript, Java, Kotlin, C, SQL." />
 </picture>
 
 ### GitHub activity
