@@ -51,7 +51,7 @@ I'm **Dharshan**, a full-stack developer building offline-first apps and tools f
 
 <picture>
   <source media="(max-width: 720px)" srcset="./assets/activity-mobile.svg" />
-  <img src="./assets/activity.svg?v=ink" width="100%" alt="Contribution total, current and longest streaks over the past year, and a graph of daily contributions for the last 30 days" />
+  <img src="https://raw.githubusercontent.com/dharshan-02/dharshan-02/main/assets/activity.svg?v=ink" width="100%" alt="Contribution total, current and longest streaks over the past year, and a graph of daily contributions for the last 30 days" />
 </picture>
 
 <p align="center">
