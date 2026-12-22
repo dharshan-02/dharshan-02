@@ -43,12 +43,11 @@
 ### GitHub activity
 
 <picture>
-  <source media="(max-width: 720px)" srcset="./assets/insights-mobile.svg" />
-  <img src="./assets/insights.svg" width="100%" alt="Contributions, active days, current and longest streaks over the past year. The bars show daily activity over the last 30 days." />
+  <source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/dharshan-02/dharshan-02/refs/heads/main/assets/insights-mobile.svg" />
+  <img src="https://raw.githubusercontent.com/dharshan-02/dharshan-02/refs/heads/main/assets/insights.svg" width="100%" alt="Contributions, active days, current and longest streaks over the past year. The bars show daily activity over the last 30 days." />
 </picture>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/calendar.svg" />
-  <img src="./assets/snake.svg" width="100%" alt="A glowing cyan and violet snake collects the active days on my GitHub contribution calendar" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/dharshan-02/dharshan-02/refs/heads/main/assets/calendar.svg" />
+  <img src="https://raw.githubusercontent.com/dharshan-02/dharshan-02/refs/heads/main/assets/snake.svg" width="100%" alt="A glowing cyan and violet snake collects the active days on my GitHub contribution calendar" />
 </picture>
-
