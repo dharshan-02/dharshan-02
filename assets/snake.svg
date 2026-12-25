@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="286" viewBox="0 0 1200 286" role="img">
-<title>Contribution snake · 21 Dec 2025 – 24 Dec 2026</title>
+<title>Contribution snake · 21 Dec 2025 – 25 Dec 2026</title>
 <defs><pattern id="tile" patternUnits="userSpaceOnUse" x="17" y="46" width="22" height="22"><rect x="2" y="2" width="18" height="18" rx="4" fill="#151e39"/></pattern>
 <linearGradient id="progress"><stop stop-color="#7652fc"/><stop offset=".6" stop-color="#5199ff"/><stop offset="1" stop-color="#48f9df"/></linearGradient>
 <radialGradient id="aura"><stop stop-color="#51ffeb" stop-opacity=".58"/><stop offset="1" stop-color="#3ad7ff" stop-opacity="0"/></radialGradient>
 <clipPath id="bounds"><rect x="17" y="39" width="1166" height="164"/></clipPath></defs>
 <rect width="1200" height="286" rx="18" fill="#080b16"/>
 <g clip-path="url(#bounds)">
-<path fill="url(#tile)" d="M17 46h1144v110h22V46h-22v154H17Z" fill-rule="evenodd"/>
+<path fill="url(#tile)" d="M17 46h1144v132h22V46h-22v154H17Z" fill-rule="evenodd"/>
 <rect x="86" y="115" height="16" width="16" rx="3" fill="#5f51c6"><animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.02344;0.99999;1" calcMode="discrete" begin="-1.5s" dur="16.000s" repeatCount="indefinite"/></rect>
 <rect x="108" y="115" height="16" width="16" rx="3" fill="#5f51c6"><animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.03125;0.99999;1" calcMode="discrete" begin="-1.5s" dur="16.000s" repeatCount="indefinite"/></rect>
 <rect x="108" y="93" height="16" width="16" rx="3" fill="#5f51c6"><animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.03906;0.99999;1" calcMode="discrete" begin="-1.5s" dur="16.000s" repeatCount="indefinite"/></rect>
