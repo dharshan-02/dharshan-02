@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="222" viewBox="0 0 420 222" role="img" font-family="Arial,sans-serif">
+<title>Idea → Prototype → Build → Ship → Learn &amp; Iterate → back to Idea.</title>
+<defs>
+<linearGradient id="base" x2=".8" y2="1"><stop stop-color="#241118"/><stop offset=".6" stop-color="#110f14"/><stop offset="1" stop-color="#190e14"/></linearGradient>
+<linearGradient id="stone" x2=".35" y2="1"><stop stop-color="#491623"/><stop offset="1" stop-color="#1e1018"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#ff1448" stop-opacity=".42"/><stop offset="1" stop-color="#ff1746" stop-opacity="0"/></radialGradient>
+</defs>
+
+<rect x=".75" y=".75" width="418.5" height="220.5" rx="16" fill="url(#base)" stroke="#502333" stroke-width="1.5"/>
+<g fill="none"><path d="M101 44H180" stroke="#a44556" stroke-width="1.8"/><path transform="translate(180 44) scale(1 1)" d="M-8-5 0 0-8 5" fill="none" stroke="#ff7286" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g fill="none"><path d="M239 44H318" stroke="#a44556" stroke-width="1.8"/><path transform="translate(318 44) scale(1 1)" d="M-8-5 0 0-8 5" fill="none" stroke="#ff7286" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g fill="none"><path d="M377 44H382Q397 44 397 59V137Q397 152 382 152H325" stroke="#a44556" stroke-width="1.8"/><path transform="translate(325 152) scale(-1 1)" d="M-8-5 0 0-8 5" fill="none" stroke="#ff7286" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g fill="none"><path d="M266 152H151" stroke="#a44556" stroke-width="1.8"/><path transform="translate(151 152) scale(-1 1)" d="M-8-5 0 0-8 5" fill="none" stroke="#ff7286" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g fill="none"><path d="M92 152H38Q23 152 23 137V59Q23 44 38 44H42" stroke="#913444" stroke-width="1.8"/><path transform="translate(42 44) scale(1 1)" d="M-8-5 0 0-8 5" fill="none" stroke="#ff7286" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(72 44)">
+ <circle r="23" fill="url(#stone)" stroke="#9f3a52" stroke-width="1.4"/>
+ 
+ <g fill="none" stroke="#ff8094" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" transform="scale(0.85)"><path d="M-5 6C-5 2-10 1-10-5a10 10 0 1 1 20 0c0 6-5 7-5 11Z M-4 10h8 M-2 14h4 M0 6V0L-3-3M0 0l3-3"/></g>
+ <text y="46" font-size="17.4" fill="#fff4f5" text-anchor="middle" letter-spacing="-.25" font-weight="600">Idea</text>
+</g>
+<g transform="translate(210 44)">
+ <circle r="23" fill="url(#stone)" stroke="#9f3a52" stroke-width="1.4"/>
+ 
+ <g fill="none" stroke="#ff8094" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" transform="scale(0.85)"><path d="M-15-6 0-14 15-6 0 2Z" fill="#ff3e6120"/><path d="M-15 0 0 8 15 0 M-15 6 0 14 15 6"/></g>
+ <text y="46" font-size="17.4" fill="#fff4f5" text-anchor="middle" letter-spacing="-.25" font-weight="600">Prototype</text>
+</g>
+<g transform="translate(348 44)">
+ <circle r="23" fill="url(#stone)" stroke="#9f3a52" stroke-width="1.4"/>
+ 
+ <g fill="none" stroke="#ff8094" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" transform="scale(0.85)"><path d="M-8-7l-7 7 7 7M8-7l7 7-7 7M3-12l-6 24"/></g>
+ <text y="46" font-size="17.4" fill="#fff4f5" text-anchor="middle" letter-spacing="-.25" font-weight="600">Build</text>
+</g>
+<g transform="translate(295 152)">
+ <circle r="23" fill="url(#stone)" stroke="#9f3a52" stroke-width="1.4"/>
+ 
+ <g fill="none" stroke="#ff8094" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" transform="scale(0.85)"><path d="M-15-2 14-14 5 14-2 4-15-2Z M-2 4l16-18M-2 4l-2 8 6-4"/></g>
+ <text y="46" font-size="17.4" fill="#fff4f5" text-anchor="middle" letter-spacing="-.25" font-weight="600">Ship</text>
+</g>
+<g transform="translate(121 152)">
+ <circle r="23" fill="url(#stone)" stroke="#9f3a52" stroke-width="1.4"/>
+ 
+ <g fill="none" stroke="#ffc2b6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" transform="scale(0.85)"><path d="M-12-2a12 12 0 0 1 21-6l3 4M12-12v8H4M12 2A12 12 0 0 1-9 8l-3-4M-12 12V4h8"/></g>
+ <text y="46" font-size="17.4" fill="#fff4f5" text-anchor="middle" letter-spacing="-.25" font-weight="600">Learn &amp; Iterate</text>
+</g>
+</svg>

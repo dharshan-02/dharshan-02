@@ -15,6 +15,21 @@
   <a href="https://dharshann.vercel.app/"><picture><source media="(max-width: 960px)" srcset="./assets/crimson/visit-portfolio-compact.svg" /><img src="./assets/crimson/visit-portfolio.svg" alt="Portfolio" /></picture></a><a href="https://www.linkedin.com/in/02-dharshan/"><picture><source media="(max-width: 960px)" srcset="./assets/crimson/visit-linkedin-compact.svg" /><img src="./assets/crimson/visit-linkedin.svg" alt="LinkedIn" /></picture></a><a href="https://github.com/dharshan-02?tab=repositories"><picture><source media="(max-width: 960px)" srcset="./assets/crimson/visit-repositories-compact.svg" /><img src="./assets/crimson/visit-repositories.svg" alt="Repositories" /></picture></a>
 </p>
 
+### About Me
+
+I’m **Dharshan B**, a final-year B.Tech student in Information Technology at **Bannari Amman Institute of Technology**. I’m interested in full-stack engineering, developer tooling, and AI security.
+
+I built **ContinuityOS**, an offline-first workspace, and **TracePilot**, a tool that shows which files a code change affects. For **RAGShield**, my final-year project in RAG security, I’m testing how to spot hidden instructions in documents an AI retrieves.
+
+> I like the moment a prototype turns a guess into a better question.
+
+<picture>
+  <source media="(max-width: 960px) and (prefers-reduced-motion: reduce)" srcset="./assets/crimson/process-mobile-still.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/crimson/process-still.svg" />
+  <source media="(max-width: 960px)" srcset="./assets/crimson/process-mobile.svg" />
+  <img src="./assets/crimson/process.svg" width="100%" alt="Idea → Prototype → Build → Ship → Learn &amp; Iterate → back to Idea." />
+</picture>
+
 ### Selected projects
 
 <p align="center">
@@ -47,3 +62,18 @@
 </picture>
 
 
+<h3 align="center">Let's Build Something</h3>
+
+<p align="center">
+  I’m open to <strong>collaborations</strong>, <strong>internships</strong>, and interesting engineering problems.<br />
+  What’s the hardest part of what you’re building? I’d love to hear about it on LinkedIn.
+</p>
+
+<p align="center">
+  <a href="https://dharshann.vercel.app/"><picture><source media="(max-width: 960px)" srcset="./assets/crimson/visit-portfolio-compact.svg" /><img src="./assets/crimson/visit-portfolio.svg" alt="Portfolio" /></picture></a><a href="https://www.linkedin.com/in/02-dharshan/"><picture><source media="(max-width: 960px)" srcset="./assets/crimson/visit-linkedin-compact.svg" /><img src="./assets/crimson/visit-linkedin.svg" alt="LinkedIn" /></picture></a>
+</p>
+
+<p align="center">
+  <img src="./assets/crimson/horizon-mark.svg" width="100%" alt="" /><br />
+  <sub>Curiosity gets me started. Building keeps me learning.</sub>
+</p>

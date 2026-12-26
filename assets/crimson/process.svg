@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="154" viewBox="0 0 960 154" role="img" font-family="Arial,sans-serif">
+<title>Idea → Prototype → Build → Ship → Learn &amp; Iterate → back to Idea.</title>
+<defs>
+<linearGradient id="base" x2=".8" y2="1"><stop stop-color="#241118"/><stop offset=".6" stop-color="#110f14"/><stop offset="1" stop-color="#190e14"/></linearGradient>
+<linearGradient id="stone" x2=".35" y2="1"><stop stop-color="#491623"/><stop offset="1" stop-color="#1e1018"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#ff1448" stop-opacity=".42"/><stop offset="1" stop-color="#ff1746" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+ .focus {opacity:0;animation:light 10s ease-in-out infinite}
+ .ray {opacity:0;animation:send 10s linear infinite}
+ @keyframes light {0%,23%,100%{opacity:0}4%,12%{opacity:1}}
+ @keyframes send {0%{opacity:0;stroke-dashoffset:26}2%{opacity:1}16%{opacity:1}18%,100%{opacity:0;stroke-dashoffset:-102}}
+ @media(prefers-reduced-motion:reduce){.focus,.ray{animation:none;opacity:0}}
+ </style>
+<rect x=".75" y=".75" width="958.5" height="152.5" rx="16" fill="url(#base)" stroke="#502333" stroke-width="1.5"/>
+<g fill="none"><path d="M116 49H241" stroke="#a44556" stroke-width="1.8"/><path class="ray" d="M116 49H241" pathLength="100" stroke="#ff9fa6" stroke-dasharray="24 130" stroke-dashoffset="26" stroke-width="3" style="animation-delay:0.5s"/><path transform="translate(241 49) scale(1 1)" d="M-8-5 0 0-8 5" fill="none" stroke="#ff7286" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g fill="none"><path d="M306 49H431" stroke="#a44556" stroke-width="1.8"/><path class="ray" d="M306 49H431" pathLength="100" stroke="#ff9fa6" stroke-dasharray="24 130" stroke-dashoffset="26" stroke-width="3" style="animation-delay:2.5s"/><path transform="translate(431 49) scale(1 1)" d="M-8-5 0 0-8 5" fill="none" stroke="#ff7286" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g fill="none"><path d="M496 49H621" stroke="#a44556" stroke-width="1.8"/><path class="ray" d="M496 49H621" pathLength="100" stroke="#ff9fa6" stroke-dasharray="24 130" stroke-dashoffset="26" stroke-width="3" style="animation-delay:4.5s"/><path transform="translate(621 49) scale(1 1)" d="M-8-5 0 0-8 5" fill="none" stroke="#ff7286" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g fill="none"><path d="M686 49H816" stroke="#a44556" stroke-width="1.8"/><path class="ray" d="M686 49H816" pathLength="100" stroke="#ff9fa6" stroke-dasharray="24 130" stroke-dashoffset="26" stroke-width="3" style="animation-delay:6.5s"/><path transform="translate(816 49) scale(1 1)" d="M-8-5 0 0-8 5" fill="none" stroke="#ff7286" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g fill="none"><path d="M881 49H909Q932 49 932 72V111Q932 132 909 132H51Q28 132 28 111V72Q28 49 51 49H51" stroke="#913444" stroke-width="1.8"/><path class="ray" d="M881 49H909Q932 49 932 72V111Q932 132 909 132H51Q28 132 28 111V72Q28 49 51 49H51" pathLength="100" stroke="#ff9fa6" stroke-dasharray="10 130" stroke-dashoffset="26" stroke-width="3" style="animation-delay:8.5s"/><path transform="translate(51 49) scale(1 1)" d="M-8-5 0 0-8 5" fill="none" stroke="#ff7286" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(84 49)">
+ <circle r="27" fill="url(#stone)" stroke="#9f3a52" stroke-width="1.4"/>
+ <g class="focus" style="animation-delay:0s"><circle r="54" fill="url(#halo)"/><circle r="27" fill="none" stroke="#ff738b" stroke-width="2"/></g>
+ <g fill="none" stroke="#ff8094" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" transform="scale(1)"><path d="M-5 6C-5 2-10 1-10-5a10 10 0 1 1 20 0c0 6-5 7-5 11Z M-4 10h8 M-2 14h4 M0 6V0L-3-3M0 0l3-3"/></g>
+ <text y="54" font-size="19" fill="#fff4f5" text-anchor="middle" letter-spacing="-.25" font-weight="600">Idea</text>
+</g>
+<g transform="translate(274 49)">
+ <circle r="27" fill="url(#stone)" stroke="#9f3a52" stroke-width="1.4"/>
+ <g class="focus" style="animation-delay:2s"><circle r="54" fill="url(#halo)"/><circle r="27" fill="none" stroke="#ff738b" stroke-width="2"/></g>
+ <g fill="none" stroke="#ff8094" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" transform="scale(1)"><path d="M-15-6 0-14 15-6 0 2Z" fill="#ff3e6120"/><path d="M-15 0 0 8 15 0 M-15 6 0 14 15 6"/></g>
+ <text y="54" font-size="19" fill="#fff4f5" text-anchor="middle" letter-spacing="-.25" font-weight="600">Prototype</text>
+</g>
+<g transform="translate(464 49)">
+ <circle r="27" fill="url(#stone)" stroke="#9f3a52" stroke-width="1.4"/>
+ <g class="focus" style="animation-delay:4s"><circle r="54" fill="url(#halo)"/><circle r="27" fill="none" stroke="#ff738b" stroke-width="2"/></g>
+ <g fill="none" stroke="#ff8094" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" transform="scale(1)"><path d="M-8-7l-7 7 7 7M8-7l7 7-7 7M3-12l-6 24"/></g>
+ <text y="54" font-size="19" fill="#fff4f5" text-anchor="middle" letter-spacing="-.25" font-weight="600">Build</text>
+</g>
+<g transform="translate(654 49)">
+ <circle r="27" fill="url(#stone)" stroke="#9f3a52" stroke-width="1.4"/>
+ <g class="focus" style="animation-delay:6s"><circle r="54" fill="url(#halo)"/><circle r="27" fill="none" stroke="#ff738b" stroke-width="2"/></g>
+ <g fill="none" stroke="#ff8094" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" transform="scale(1)"><path d="M-15-2 14-14 5 14-2 4-15-2Z M-2 4l16-18M-2 4l-2 8 6-4"/></g>
+ <text y="54" font-size="19" fill="#fff4f5" text-anchor="middle" letter-spacing="-.25" font-weight="600">Ship</text>
+</g>
+<g transform="translate(849 49)">
+ <circle r="27" fill="url(#stone)" stroke="#9f3a52" stroke-width="1.4"/>
+ <g class="focus" style="animation-delay:8s"><circle r="54" fill="url(#halo)"/><circle r="27" fill="none" stroke="#ff738b" stroke-width="2"/></g>
+ <g fill="none" stroke="#ffc2b6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" transform="scale(1)"><path d="M-12-2a12 12 0 0 1 21-6l3 4M12-12v8H4M12 2A12 12 0 0 1-9 8l-3-4M-12 12V4h8"/></g>
+ <text y="54" font-size="19" fill="#fff4f5" text-anchor="middle" letter-spacing="-.25" font-weight="600">Learn &amp; Iterate</text>
+</g>
+</svg>
