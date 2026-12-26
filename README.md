@@ -32,6 +32,8 @@
 ### GitHub activity
 
 <picture>
+  <source media="(max-width: 720px) and (prefers-reduced-motion: reduce)" srcset="./assets/insights-mobile-still.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/insights-still.svg" />
   <source media="(max-width: 720px)" srcset="./assets/insights-mobile.svg" />
   <img src="./assets/insights.svg" width="100%" alt="Contributions, active days, current and longest streaks over the past year. A mint and gold area graph shows daily contributions over the last 30 days." />
 </picture>
@@ -40,3 +42,4 @@
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/calendar.svg" />
   <img src="./assets/snake.svg" width="100%" alt="A glowing jade snake collects the active days on my GitHub contribution calendar" />
 </picture>
+

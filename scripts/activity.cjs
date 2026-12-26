@@ -97,8 +97,12 @@ ${guides}
 ${dots}</g>${dates}
 </svg>\n`
 }
-fs.writeFileSync('assets/insights.svg',draw(false))
-fs.writeFileSync('assets/insights-mobile.svg',draw(true))
+for (const mobile of [false,true]) {
+  const chart=draw(mobile)
+  const file='assets/insights'+(mobile?'-mobile':'')
+  fs.writeFileSync(file+'.svg',chart)
+  fs.writeFileSync(file+'-still.svg',chart.replace(/<style>[\s\S]*?<\/style>/,''))
+}
 // Traverse each column once and clear active cells as the head arrives.
 const weeks=Math.ceil(days.length/7)
 const left=600-(weeks-1)*11
