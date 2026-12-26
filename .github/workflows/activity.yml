@@ -24,11 +24,12 @@ jobs:
           curl -fsSL --max-time 30 --retry 3 https://github.com/users/dharshan-02/contributions | node scripts/activity.cjs
       - name: Save changed images
         run: |
-          git add assets/insights-still.svg assets/insights-mobile-still.svg assets/insights.svg assets/insights-mobile.svg assets/calendar.svg assets/snake.svg
+          git add assets/crimson/live/insights-still.svg assets/crimson/live/insights-mobile-still.svg assets/crimson/live/insights.svg assets/crimson/live/insights-mobile.svg assets/crimson/live/calendar.svg assets/crimson/live/snake.svg
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit -m "Refresh contribution graph and snake"
             git push origin HEAD:main
           fi
+
 

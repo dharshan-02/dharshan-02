@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="348" height="119" viewBox="0 0 348 119" font-family="Arial, sans-serif" role="img"><title>TracePilot. Trace a pull request’s impact and see which files to test. TypeScript   ·   Node.js.</title>
+
+ 
+ <defs>
+ <linearGradient id="night" x2=".58" y2="1"><stop stop-color="#30131e"/><stop offset=".62" stop-color="#120f15"/><stop offset="1" stop-color="#171218"/></linearGradient>
+ <linearGradient id="gem" x2=".25" y2="1"><stop stop-color="#ff8ca9"/><stop offset="1" stop-color="#dd0d47"/></linearGradient>
+ <linearGradient id="sweep" x2="0" y2="1"><stop stop-color="#ff8ca9" stop-opacity="0"/><stop offset=".5" stop-color="#ff8ca9" stop-opacity=".85"/><stop offset="1" stop-color="#ff8ca9" stop-opacity="0"/></linearGradient>
+ <linearGradient id="stroke"><stop stop-color="#ff8ca9" stop-opacity=".5"/><stop offset=".3" stop-color="#572636"/><stop offset="1" stop-color="#3c2730"/></linearGradient>
+ <radialGradient id="pool"><stop stop-color="#dd0d47" stop-opacity=".4"/><stop offset="1" stop-color="#dd0d47" stop-opacity="0"/></radialGradient>
+ <pattern id="crests" patternUnits="userSpaceOnUse" width="32" height="16"><path d="M0 16a16 16 0 0125-13M5 16A11 11 0 0126 12M10 16A6 6 0 0122 16M16 0a16 16 0 0016 16M0 16A16 16 0 0016 0" stroke="#ff839e" fill="none" stroke-width=".75" opacity=".13"/></pattern>
+ <clipPath id="edge"><rect x=".6" y="1.6" rx="10" width="346.8" height="115.8"/></clipPath>
+ <linearGradient id="ray"><stop stop-color="#ff244d" stop-opacity="0"/><stop offset=".84" stop-color="#ff4259"/><stop offset="1" stop-color="#ffddd6"/></linearGradient></defs>
+ <rect x=".6" y="1.6" rx="10" width="346.8" height="115.8" fill="url(#night)" stroke="url(#stroke)"/>
+ <g clip-path="url(#edge)"><path class="dash" d="M0 2.4h105" stroke="url(#ray)" stroke-width="1.8"/><path d="M0 2.2 H800" stroke="#fff1ec" opacity=".13" stroke-width="1.6"/>
+ <ellipse class="glow" cx="32" cy="59.5" rx="60" ry="85" fill="url(#pool)" style="animation-delay:-1.8s"/>
+ <rect x="0" y="1" width="65" height="119" fill="url(#crests)"/>
+ <g transform="translate(35 59.5) scale(0.88)"><g fill="none" stroke-linecap="round" stroke-width="2.2"><path d="M-23 0H-13C0 0-6 -17 9 -17H23" stroke="#ff8ca9" opacity=".56"/><path d="M-23 0H-13C0 0-6 -17 9 -17H23" pathLength="70" class="flow" style="animation-delay:-0.7083333333333334s" stroke="#ffe3e9" stroke-dasharray="9 61"/><circle cx="23" cy="-17" r="4" fill="#400d21" stroke="#ff8ca9"/><path d="M-23 0H-13C0 0-6 0 9 0H23" stroke="#ff8ca9" opacity=".56"/><path d="M-23 0H-13C0 0-6 0 9 0H23" pathLength="70" class="flow" style="animation-delay:0s" stroke="#ffe3e9" stroke-dasharray="9 61"/><circle cx="23" cy="0" r="4" fill="#400d21" stroke="#ff8ca9"/><path d="M-23 0H-13C0 0-6 17 9 17H23" stroke="#ff8ca9" opacity=".56"/><path d="M-23 0H-13C0 0-6 17 9 17H23" pathLength="70" class="flow" style="animation-delay:0.7083333333333334s" stroke="#ffe3e9" stroke-dasharray="9 61"/><circle cx="23" cy="17" r="4" fill="#400d21" stroke="#ff8ca9"/><rect x="-28" y="-5" width="10" height="10" rx="3" fill="#dd0d47" stroke="#ff8ca9"/></g></g>
+ </g>
+ <text x="75" y="31" fill="#fff6f5" font-size="20" font-weight="700" letter-spacing="-.44">TracePilot</text>
+ <g transform="translate(75 49)"><rect x="0" y="-10" width="84" height="21" rx="5" fill="#ec2853" fill-opacity=".085" stroke="#743041" stroke-width=".8"/><text x="42" y="5" text-anchor="middle" fill="#ffbac2" font-size="14" font-weight="500">TypeScript</text></g><g transform="translate(164 49)"><rect x="0" y="-10" width="64" height="21" rx="5" fill="#ec2853" fill-opacity=".085" stroke="#743041" stroke-width=".8"/><text x="32" y="5" text-anchor="middle" fill="#ffbac2" font-size="14" font-weight="500">Node.js</text></g>
+ <text x="75" y="80" fill="#ecdde1" font-size="16" font-weight="400" >Trace a pull request’s impact and</text><text x="75" y="100" fill="#ecdde1" font-size="16" font-weight="400" >see which files to test.</text>
+ <path transform="translate(326 24) scale(1)" d="M-5 5 5-5M-4-5H5V4" stroke="#ff8ca9" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="1.8"/>
+ <text x="275" y="31" fill="#ff8ca9" font-size="13.6" font-weight="600" ></text>
+ </svg>

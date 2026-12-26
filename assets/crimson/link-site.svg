@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="35" viewBox="0 0 80 35" font-family="Arial,sans-serif" role="img"><title>Portfolio</title>
+<g transform="translate(0 7)"><defs><linearGradient id="base" x2="0" y2="1"><stop stop-color="#c81742"/><stop offset="1" stop-color="#800d27"/></linearGradient></defs>
+ <rect x="0.5" y=".5" width="87.5" height="27" rx="6" fill="url(#base)" stroke="#f04d67"/>
+ 
+ <g transform="translate(15 14) scale(.76)"><path d="M-7 7L6-6M-5-6H6V5" fill="none" stroke="#ffdce1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/></g>
+ <text x="26" y="18" fill="#fff7f6" font-size="11.6" font-weight="600" >Portfolio</text></g></svg>
