@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="696" height="82" viewBox="0 0 696 82" font-family="Arial,sans-serif" role="img"><title>ContinuityOS. Work offline and compare edits when you reconnect. React   ·   IndexedDB.</title>
+
+ <style>
+@keyframes analyse {0%,100%{transform:translateY(-14px)}50%{transform:translateY(14px)}}
+@keyframes expand {0%,100%{transform:translateY(1px)}50%{transform:translateY(-4px)}}
+@keyframes exchange {to{stroke-dashoffset:-144}}
+@keyframes flow {to{stroke-dashoffset:-70}}
+@keyframes tick {0%,100%{transform:scaleY(.43)}50%{transform:scaleY(1)}}
+@keyframes read {0%,100%{transform:translateY(1px)}50%{transform:translateY(-6px)}}
+@keyframes breathe {from{opacity:.58}to{opacity:1}}
+.scan{animation:analyse 3.6s ease-in-out infinite}
+.plate{animation:expand 3.6s ease-in-out infinite}
+.exchange{animation:exchange 5.2s linear infinite}
+.flow{animation:flow 2.8s linear infinite}
+.tick{animation:tick 2.6s ease-in-out infinite}
+.book{animation:read 3.7s ease-in-out infinite}
+.glow{animation:breathe 3.5s ease-in-out alternate infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+ <defs>
+ <linearGradient id="night" x2=".58" y2="1"><stop stop-color="#19463b"/><stop offset=".62" stop-color="#091f1c"/><stop offset="1" stop-color="#0b231f"/></linearGradient>
+ <linearGradient id="gem" x2=".25" y2="1"><stop stop-color="#f7d597"/><stop offset="1" stop-color="#b68332"/></linearGradient>
+ <linearGradient id="sweep" x2="0" y2="1"><stop stop-color="#f7d597" stop-opacity="0"/><stop offset=".5" stop-color="#f7d597" stop-opacity=".85"/><stop offset="1" stop-color="#f7d597" stop-opacity="0"/></linearGradient>
+ <linearGradient id="stroke"><stop stop-color="#f7d597" stop-opacity=".5"/><stop offset=".3" stop-color="#244d42"/><stop offset="1" stop-color="#234740"/></linearGradient>
+ <radialGradient id="pool"><stop stop-color="#b68332" stop-opacity=".5"/><stop offset="1" stop-color="#b68332" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="3" cy="2" r=".82" fill="#f7d597" opacity=".22"/></pattern>
+ <clipPath id="edge"><rect x=".6" y="1.6" rx="13" width="694.8" height="78.8"/></clipPath>
+ </defs>
+ <rect x=".6" y="1.6" rx="13" width="694.8" height="78.8" fill="url(#night)" stroke="url(#stroke)"/>
+ <g clip-path="url(#edge)"><path d="M0 2.2 H800" stroke="#edfff2" opacity=".13" stroke-width="1.6"/>
+ <ellipse class="glow" cx="43" cy="41" rx="96" ry="85" fill="url(#pool)" style="animation-delay:-0.9s"/>
+ <rect x="0" y="1" width="88" height="82" fill="url(#grid)"/>
+ <g transform="translate(46 41) scale(1.04)"><g fill="none" stroke-linecap="round"><path d="M0 0C-7-10-11-14-17-14C-31-14-31 14-17 14C-6 14 6-14 17-14C31-14 31 14 17 14C11 14 7 10 0 0Z" stroke="#b68332" stroke-opacity=".45" stroke-width="8"/><path d="M0 0C-7-10-11-14-17-14C-31-14-31 14-17 14C-6 14 6-14 17-14C31-14 31 14 17 14C11 14 7 10 0 0Z" stroke="url(#gem)" stroke-width="4"/><path class="exchange" d="M0 0C-7-10-11-14-17-14C-31-14-31 14-17 14C-6 14 6-14 17-14C31-14 31 14 17 14C11 14 7 10 0 0Z" pathLength="144" stroke="#fff9d8" stroke-width="3" stroke-dasharray="12 60"/></g></g>
+ </g>
+ <text x="97" y="34" fill="#fffaf2" font-size="19" font-weight="700" letter-spacing="-.44">ContinuityOS</text>
+ <text x="242" y="33" fill="#f7d597" font-size="13" font-weight="500" xml:space="preserve">React  ·  IndexedDB</text>
+ <text x="97" y="59" fill="#c3dcd4" font-size="14.8" font-weight="400" >Work offline and compare edits when you reconnect.</text>
+ <path transform="translate(670 41) scale(1.1)" d="M-5 5 5-5M-4-5H5V4" stroke="#f7d597" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="1.8"/>
+ <text x="623" y="46" fill="#f7d597" font-size="13.6" font-weight="600" >Code</text>
+ </svg>

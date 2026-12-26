@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="348" height="119" viewBox="0 0 348 119" font-family="Arial,sans-serif" role="img"><title>ContinuityOS. Work offline and compare edits when you reconnect. React   ·   IndexedDB.</title>
+
+ 
+ <defs>
+ <linearGradient id="night" x2=".58" y2="1"><stop stop-color="#19463b"/><stop offset=".62" stop-color="#091f1c"/><stop offset="1" stop-color="#0b231f"/></linearGradient>
+ <linearGradient id="gem" x2=".25" y2="1"><stop stop-color="#f7d597"/><stop offset="1" stop-color="#b68332"/></linearGradient>
+ <linearGradient id="sweep" x2="0" y2="1"><stop stop-color="#f7d597" stop-opacity="0"/><stop offset=".5" stop-color="#f7d597" stop-opacity=".85"/><stop offset="1" stop-color="#f7d597" stop-opacity="0"/></linearGradient>
+ <linearGradient id="stroke"><stop stop-color="#f7d597" stop-opacity=".5"/><stop offset=".3" stop-color="#244d42"/><stop offset="1" stop-color="#234740"/></linearGradient>
+ <radialGradient id="pool"><stop stop-color="#b68332" stop-opacity=".5"/><stop offset="1" stop-color="#b68332" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="3" cy="2" r=".82" fill="#f7d597" opacity=".22"/></pattern>
+ <clipPath id="edge"><rect x=".6" y="1.6" rx="13" width="346.8" height="115.8"/></clipPath>
+ </defs>
+ <rect x=".6" y="1.6" rx="13" width="346.8" height="115.8" fill="url(#night)" stroke="url(#stroke)"/>
+ <g clip-path="url(#edge)"><path d="M0 2.2 H800" stroke="#edfff2" opacity=".13" stroke-width="1.6"/>
+ <ellipse class="glow" cx="32" cy="59.5" rx="60" ry="85" fill="url(#pool)" style="animation-delay:-0.9s"/>
+ <rect x="0" y="1" width="65" height="119" fill="url(#grid)"/>
+ <g transform="translate(35 59.5) scale(0.88)"><g fill="none" stroke-linecap="round"><path d="M0 0C-7-10-11-14-17-14C-31-14-31 14-17 14C-6 14 6-14 17-14C31-14 31 14 17 14C11 14 7 10 0 0Z" stroke="#b68332" stroke-opacity=".45" stroke-width="8"/><path d="M0 0C-7-10-11-14-17-14C-31-14-31 14-17 14C-6 14 6-14 17-14C31-14 31 14 17 14C11 14 7 10 0 0Z" stroke="url(#gem)" stroke-width="4"/><path class="exchange" d="M0 0C-7-10-11-14-17-14C-31-14-31 14-17 14C-6 14 6-14 17-14C31-14 31 14 17 14C11 14 7 10 0 0Z" pathLength="144" stroke="#fff9d8" stroke-width="3" stroke-dasharray="12 60"/></g></g>
+ </g>
+ <text x="75" y="31" fill="#fffaf2" font-size="20" font-weight="700" letter-spacing="-.44">ContinuityOS</text>
+ <text x="75" y="54" fill="#f7d597" font-size="14" font-weight="500" xml:space="preserve">React  ·  IndexedDB</text>
+ <text x="75" y="80" fill="#c3dcd4" font-size="16" font-weight="400" >Work offline and compare edits</text><text x="75" y="100" fill="#c3dcd4" font-size="16" font-weight="400" >when you reconnect.</text>
+ <path transform="translate(326 24) scale(1)" d="M-5 5 5-5M-4-5H5V4" stroke="#f7d597" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="1.8"/>
+ <text x="275" y="31" fill="#f7d597" font-size="13.6" font-weight="600" ></text>
+ </svg>

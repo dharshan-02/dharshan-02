@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="119" viewBox="0 0 400 119" font-family="Arial,sans-serif" role="img"><title>RAGShield · Private repository. Checks for hidden instructions and conflicting sources before answering. Python   ·   FastAPI   ·   Next.js   ·   Qdrant.</title>
+
+ 
+ <defs>
+ <linearGradient id="night" x2=".58" y2="1"><stop stop-color="#19463b"/><stop offset=".62" stop-color="#091f1c"/><stop offset="1" stop-color="#0b231f"/></linearGradient>
+ <linearGradient id="gem" x2=".25" y2="1"><stop stop-color="#75f5c6"/><stop offset="1" stop-color="#0ba585"/></linearGradient>
+ <linearGradient id="sweep" x2="0" y2="1"><stop stop-color="#75f5c6" stop-opacity="0"/><stop offset=".5" stop-color="#75f5c6" stop-opacity=".85"/><stop offset="1" stop-color="#75f5c6" stop-opacity="0"/></linearGradient>
+ <linearGradient id="stroke"><stop stop-color="#75f5c6" stop-opacity=".5"/><stop offset=".3" stop-color="#244d42"/><stop offset="1" stop-color="#234740"/></linearGradient>
+ <radialGradient id="pool"><stop stop-color="#0ba585" stop-opacity=".5"/><stop offset="1" stop-color="#0ba585" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="3" cy="2" r=".82" fill="#75f5c6" opacity=".22"/></pattern>
+ <clipPath id="edge"><rect x=".6" y="1.6" rx="13" width="398.8" height="115.8"/></clipPath>
+ </defs>
+ <rect x=".6" y="1.6" rx="13" width="398.8" height="115.8" fill="url(#night)" stroke="url(#stroke)"/>
+ <g clip-path="url(#edge)"><path d="M0 2.2 H800" stroke="#edfff2" opacity=".13" stroke-width="1.6"/>
+ <ellipse class="glow" cx="32" cy="59.5" rx="60" ry="85" fill="url(#pool)" style="animation-delay:-0s"/>
+ <rect x="0" y="1" width="65" height="119" fill="url(#grid)"/>
+ <g transform="translate(35 59.5) scale(0.88)"><g transform="translate(0 9)"><g ><path d="M-22 0 0-11 22 0v4L0 15l-22-11Z" fill="#073c33" stroke="#75f5c6" stroke-opacity=".7" stroke-linejoin="round"/><path d="M-22 0 0-11 22 0 0 11Z" fill="url(#gem)" fill-opacity="0.34" stroke="#75f5c6" stroke-linejoin="round"/></g></g><g transform="translate(0 0)"><g ><path d="M-22 0 0-11 22 0v4L0 15l-22-11Z" fill="#073c33" stroke="#75f5c6" stroke-opacity=".7" stroke-linejoin="round"/><path d="M-22 0 0-11 22 0 0 11Z" fill="url(#gem)" fill-opacity="0.34" stroke="#75f5c6" stroke-linejoin="round"/></g></g><g transform="translate(0 -9)"><g class="plate"><path d="M-22 0 0-11 22 0v4L0 15l-22-11Z" fill="#073c33" stroke="#75f5c6" stroke-opacity=".7" stroke-linejoin="round"/><path d="M-22 0 0-11 22 0 0 11Z" fill="url(#gem)" fill-opacity="0.85" stroke="#75f5c6" stroke-linejoin="round"/></g></g><g class="scan"><rect x="-27" y="-5" width="54" height="10" fill="url(#sweep)"/><path stroke="#d6fff4" stroke-width="1.7" d="M-26 0H26"/></g></g>
+ </g>
+ <text x="75" y="31" fill="#fffaf2" font-size="20" font-weight="700" letter-spacing="-.44">RAGShield</text>
+ <text x="75" y="54" fill="#75f5c6" font-size="14" font-weight="500" xml:space="preserve">Python  ·  FastAPI  ·  Next.js  ·  Qdrant</text>
+ <text x="75" y="80" fill="#c3dcd4" font-size="16" font-weight="400" >Checks for hidden instructions and</text><text x="75" y="100" fill="#c3dcd4" font-size="16" font-weight="400" >conflicting sources before answering.</text>
+ <g transform="translate(321 26)" stroke="#f5d79d" fill="none" stroke-width="1.6"><rect x="-6" y="-1" width="12" height="10" rx="2"/><path d="M-4-1v-4a4 4 0 0 1 8 0v4"/></g>
+ <text x="336" y="31" fill="#f0d6a3" font-size="13.6" font-weight="600" >Private</text>
+ </svg>

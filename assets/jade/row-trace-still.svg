@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="696" height="82" viewBox="0 0 696 82" font-family="Arial,sans-serif" role="img"><title>TracePilot. Trace a pull request’s impact and see which files to test. TypeScript   ·   Node.js.</title>
+
+ 
+ <defs>
+ <linearGradient id="night" x2=".58" y2="1"><stop stop-color="#19463b"/><stop offset=".62" stop-color="#091f1c"/><stop offset="1" stop-color="#0b231f"/></linearGradient>
+ <linearGradient id="gem" x2=".25" y2="1"><stop stop-color="#8af7dd"/><stop offset="1" stop-color="#19ae9e"/></linearGradient>
+ <linearGradient id="sweep" x2="0" y2="1"><stop stop-color="#8af7dd" stop-opacity="0"/><stop offset=".5" stop-color="#8af7dd" stop-opacity=".85"/><stop offset="1" stop-color="#8af7dd" stop-opacity="0"/></linearGradient>
+ <linearGradient id="stroke"><stop stop-color="#8af7dd" stop-opacity=".5"/><stop offset=".3" stop-color="#244d42"/><stop offset="1" stop-color="#234740"/></linearGradient>
+ <radialGradient id="pool"><stop stop-color="#19ae9e" stop-opacity=".5"/><stop offset="1" stop-color="#19ae9e" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="3" cy="2" r=".82" fill="#8af7dd" opacity=".22"/></pattern>
+ <clipPath id="edge"><rect x=".6" y="1.6" rx="13" width="694.8" height="78.8"/></clipPath>
+ </defs>
+ <rect x=".6" y="1.6" rx="13" width="694.8" height="78.8" fill="url(#night)" stroke="url(#stroke)"/>
+ <g clip-path="url(#edge)"><path d="M0 2.2 H800" stroke="#edfff2" opacity=".13" stroke-width="1.6"/>
+ <ellipse class="glow" cx="43" cy="41" rx="96" ry="85" fill="url(#pool)" style="animation-delay:-1.8s"/>
+ <rect x="0" y="1" width="88" height="82" fill="url(#grid)"/>
+ <g transform="translate(46 41) scale(1.04)"><g fill="none" stroke-linecap="round" stroke-width="2.2"><path d="M-23 0H-13C0 0-6 -17 9 -17H23" stroke="#8af7dd" opacity=".56"/><path d="M-23 0H-13C0 0-6 -17 9 -17H23" pathLength="70" class="flow" style="animation-delay:-0.7083333333333334s" stroke="#e1fffd" stroke-dasharray="9 61"/><circle cx="23" cy="-17" r="4" fill="#0c3c35" stroke="#8af7dd"/><path d="M-23 0H-13C0 0-6 0 9 0H23" stroke="#8af7dd" opacity=".56"/><path d="M-23 0H-13C0 0-6 0 9 0H23" pathLength="70" class="flow" style="animation-delay:0s" stroke="#e1fffd" stroke-dasharray="9 61"/><circle cx="23" cy="0" r="4" fill="#0c3c35" stroke="#8af7dd"/><path d="M-23 0H-13C0 0-6 17 9 17H23" stroke="#8af7dd" opacity=".56"/><path d="M-23 0H-13C0 0-6 17 9 17H23" pathLength="70" class="flow" style="animation-delay:0.7083333333333334s" stroke="#e1fffd" stroke-dasharray="9 61"/><circle cx="23" cy="17" r="4" fill="#0c3c35" stroke="#8af7dd"/><rect x="-28" y="-5" width="10" height="10" rx="3" fill="#19ae9e" stroke="#8af7dd"/></g></g>
+ </g>
+ <text x="97" y="34" fill="#fffaf2" font-size="19" font-weight="700" letter-spacing="-.44">TracePilot</text>
+ <text x="212" y="33" fill="#8af7dd" font-size="13" font-weight="500" xml:space="preserve">TypeScript  ·  Node.js</text>
+ <text x="97" y="59" fill="#c3dcd4" font-size="14.8" font-weight="400" >Trace a pull request’s impact and see which files to test.</text>
+ <path transform="translate(670 41) scale(1.1)" d="M-5 5 5-5M-4-5H5V4" stroke="#8af7dd" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="1.8"/>
+ <text x="623" y="46" fill="#8af7dd" font-size="13.6" font-weight="600" >Code</text>
+ </svg>

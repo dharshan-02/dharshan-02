@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="348" height="119" viewBox="0 0 348 119" font-family="Arial,sans-serif" role="img"><title>TracePilot. Trace a pull request’s impact and see which files to test. TypeScript   ·   Node.js.</title>
+
+ <style>
+@keyframes analyse {0%,100%{transform:translateY(-14px)}50%{transform:translateY(14px)}}
+@keyframes expand {0%,100%{transform:translateY(1px)}50%{transform:translateY(-4px)}}
+@keyframes exchange {to{stroke-dashoffset:-144}}
+@keyframes flow {to{stroke-dashoffset:-70}}
+@keyframes tick {0%,100%{transform:scaleY(.43)}50%{transform:scaleY(1)}}
+@keyframes read {0%,100%{transform:translateY(1px)}50%{transform:translateY(-6px)}}
+@keyframes breathe {from{opacity:.58}to{opacity:1}}
+.scan{animation:analyse 3.6s ease-in-out infinite}
+.plate{animation:expand 3.6s ease-in-out infinite}
+.exchange{animation:exchange 5.2s linear infinite}
+.flow{animation:flow 2.8s linear infinite}
+.tick{animation:tick 2.6s ease-in-out infinite}
+.book{animation:read 3.7s ease-in-out infinite}
+.glow{animation:breathe 3.5s ease-in-out alternate infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+ <defs>
+ <linearGradient id="night" x2=".58" y2="1"><stop stop-color="#19463b"/><stop offset=".62" stop-color="#091f1c"/><stop offset="1" stop-color="#0b231f"/></linearGradient>
+ <linearGradient id="gem" x2=".25" y2="1"><stop stop-color="#8af7dd"/><stop offset="1" stop-color="#19ae9e"/></linearGradient>
+ <linearGradient id="sweep" x2="0" y2="1"><stop stop-color="#8af7dd" stop-opacity="0"/><stop offset=".5" stop-color="#8af7dd" stop-opacity=".85"/><stop offset="1" stop-color="#8af7dd" stop-opacity="0"/></linearGradient>
+ <linearGradient id="stroke"><stop stop-color="#8af7dd" stop-opacity=".5"/><stop offset=".3" stop-color="#244d42"/><stop offset="1" stop-color="#234740"/></linearGradient>
+ <radialGradient id="pool"><stop stop-color="#19ae9e" stop-opacity=".5"/><stop offset="1" stop-color="#19ae9e" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="3" cy="2" r=".82" fill="#8af7dd" opacity=".22"/></pattern>
+ <clipPath id="edge"><rect x=".6" y="1.6" rx="13" width="346.8" height="115.8"/></clipPath>
+ </defs>
+ <rect x=".6" y="1.6" rx="13" width="346.8" height="115.8" fill="url(#night)" stroke="url(#stroke)"/>
+ <g clip-path="url(#edge)"><path d="M0 2.2 H800" stroke="#edfff2" opacity=".13" stroke-width="1.6"/>
+ <ellipse class="glow" cx="32" cy="59.5" rx="60" ry="85" fill="url(#pool)" style="animation-delay:-1.8s"/>
+ <rect x="0" y="1" width="65" height="119" fill="url(#grid)"/>
+ <g transform="translate(35 59.5) scale(0.88)"><g fill="none" stroke-linecap="round" stroke-width="2.2"><path d="M-23 0H-13C0 0-6 -17 9 -17H23" stroke="#8af7dd" opacity=".56"/><path d="M-23 0H-13C0 0-6 -17 9 -17H23" pathLength="70" class="flow" style="animation-delay:-0.7083333333333334s" stroke="#e1fffd" stroke-dasharray="9 61"/><circle cx="23" cy="-17" r="4" fill="#0c3c35" stroke="#8af7dd"/><path d="M-23 0H-13C0 0-6 0 9 0H23" stroke="#8af7dd" opacity=".56"/><path d="M-23 0H-13C0 0-6 0 9 0H23" pathLength="70" class="flow" style="animation-delay:0s" stroke="#e1fffd" stroke-dasharray="9 61"/><circle cx="23" cy="0" r="4" fill="#0c3c35" stroke="#8af7dd"/><path d="M-23 0H-13C0 0-6 17 9 17H23" stroke="#8af7dd" opacity=".56"/><path d="M-23 0H-13C0 0-6 17 9 17H23" pathLength="70" class="flow" style="animation-delay:0.7083333333333334s" stroke="#e1fffd" stroke-dasharray="9 61"/><circle cx="23" cy="17" r="4" fill="#0c3c35" stroke="#8af7dd"/><rect x="-28" y="-5" width="10" height="10" rx="3" fill="#19ae9e" stroke="#8af7dd"/></g></g>
+ </g>
+ <text x="75" y="31" fill="#fffaf2" font-size="20" font-weight="700" letter-spacing="-.44">TracePilot</text>
+ <text x="75" y="54" fill="#8af7dd" font-size="14" font-weight="500" xml:space="preserve">TypeScript  ·  Node.js</text>
+ <text x="75" y="80" fill="#c3dcd4" font-size="16" font-weight="400" >Trace a pull request’s impact and</text><text x="75" y="100" fill="#c3dcd4" font-size="16" font-weight="400" >see which files to test.</text>
+ <path transform="translate(326 24) scale(1)" d="M-5 5 5-5M-4-5H5V4" stroke="#8af7dd" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="1.8"/>
+ <text x="275" y="31" fill="#8af7dd" font-size="13.6" font-weight="600" ></text>
+ </svg>
