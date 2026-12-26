@@ -8,8 +8,11 @@
 </p>
 
 <p align="center">
-  <sub>I build <strong>offline-first apps</strong>, developer tools, and&nbsp;AI&nbsp;that&nbsp;checks&nbsp;its&nbsp;sources.</sub><br />
-  <a href="https://dharshann.vercel.app/"><img src="./assets/crimson/link-site.svg" alt="Portfolio" /></a><a href="https://www.linkedin.com/in/02-dharshan/"><img src="./assets/crimson/link-network.svg" alt="LinkedIn" /></a><a href="https://github.com/dharshan-02?tab=repositories"><img src="./assets/crimson/link-source.svg" alt="Repositories" /></a>
+  I build <strong>offline-first apps</strong>, <strong>developer tools</strong>, and&nbsp;<strong>AI</strong>&nbsp;that&nbsp;checks&nbsp;its&nbsp;sources.
+</p>
+
+<p align="center">
+  <a href="https://dharshann.vercel.app/"><picture><source media="(max-width: 650px)" srcset="./assets/crimson/visit-portfolio-compact.svg" /><img src="./assets/crimson/visit-portfolio.svg" alt="Portfolio" /></picture></a><a href="https://www.linkedin.com/in/02-dharshan/"><picture><source media="(max-width: 650px)" srcset="./assets/crimson/visit-linkedin-compact.svg" /><img src="./assets/crimson/visit-linkedin.svg" alt="LinkedIn" /></picture></a><a href="https://github.com/dharshan-02?tab=repositories"><picture><source media="(max-width: 650px)" srcset="./assets/crimson/visit-repositories-compact.svg" /><img src="./assets/crimson/visit-repositories.svg" alt="Repositories" /></picture></a>
 </p>
 
 ### Selected projects

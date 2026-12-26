@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="60" viewBox="0 0 70 60" role="img" font-family="Arial,sans-serif">
+<title>Portfolio</title>
+<defs>
+ <linearGradient id="plate" x2=".24" y2="1"><stop stop-color="#3d1420"/><stop offset="1" stop-color="#1c1016"/></linearGradient>
+ <linearGradient id="rim" x2=".6" y2="1"><stop stop-color="#dc3758"/><stop offset=".8" stop-color="#832336"/></linearGradient>
+ <linearGradient id="light"><stop stop-color="#ff284e" stop-opacity="0"/><stop offset=".5" stop-color="#ff5474"/><stop offset="1" stop-color="#ff284e" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="3.5" y="1.5" width="63" height="57" rx="8" fill="url(#plate)" stroke="url(#rim)"/>
+<path d="M20 2h30" stroke="url(#light)" stroke-width="1.9"/>
+<g transform="translate(35 18) scale(0.94)"><g fill="none" stroke="#ff657c" stroke-width="1.7" stroke-linejoin="round"><path d="M0-10L9-5V5L0 10-9 5V-5Z" fill="#ff425c" fill-opacity=".11"/><path d="M-9-5L0 0 9-5M0 0V10"/><path d="M-4.5-7.5L4.5-2.5" stroke="#ff9c9f"/></g></g>
+<text x="35" y="46" text-anchor="middle" letter-spacing="-.23" fill="#fff5f5" font-weight="600" font-size="11.8">Portfolio</text>
+
+</svg>

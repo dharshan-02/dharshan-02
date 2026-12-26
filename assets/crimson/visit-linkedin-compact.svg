@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="60" viewBox="0 0 70 60" role="img" font-family="Arial,sans-serif">
+<title>LinkedIn</title>
+<defs>
+ <linearGradient id="plate" x2=".24" y2="1"><stop stop-color="#241b20"/><stop offset="1" stop-color="#101014"/></linearGradient>
+ <linearGradient id="rim" x2=".6" y2="1"><stop stop-color="#77424c"/><stop offset=".8" stop-color="#43333b"/></linearGradient>
+ <linearGradient id="light"><stop stop-color="#ff284e" stop-opacity="0"/><stop offset=".5" stop-color="#ff5474"/><stop offset="1" stop-color="#ff284e" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="3.5" y="1.5" width="63" height="57" rx="8" fill="url(#plate)" stroke="url(#rim)"/>
+<path d="M20 2h30" stroke="url(#light)" stroke-width="1.9"/>
+<g transform="translate(35 18) scale(0.94)"><rect x="-9.4" y="-9.4" width="18.8" height="18.8" rx="4" fill="#ffa6aa"/><g fill="#231219"><circle cx="-5" cy="-5.2" r="1.57"/><path d="M-6.3-2.3h2.6v8.5h-2.6zM-1.7-2.3H.8v1.2q.96-1.55 2.8-1.45 3.18 0 3.18 3.9V6.2H4.15V1.65q0-2-1.47-2Q.92-.35.92 1.69V6.2H-1.7Z"/></g></g>
+<text x="35" y="46" text-anchor="middle" letter-spacing="-.23" fill="#fff5f5" font-weight="600" font-size="11.8">LinkedIn</text>
+
+</svg>
