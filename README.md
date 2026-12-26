@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://dharshann.vercel.app/"><picture><source media="(max-width: 650px)" srcset="./assets/crimson/visit-portfolio-compact.svg" /><img src="./assets/crimson/visit-portfolio.svg" alt="Portfolio" /></picture></a><a href="https://www.linkedin.com/in/02-dharshan/"><picture><source media="(max-width: 650px)" srcset="./assets/crimson/visit-linkedin-compact.svg" /><img src="./assets/crimson/visit-linkedin.svg" alt="LinkedIn" /></picture></a><a href="https://github.com/dharshan-02?tab=repositories"><picture><source media="(max-width: 650px)" srcset="./assets/crimson/visit-repositories-compact.svg" /><img src="./assets/crimson/visit-repositories.svg" alt="Repositories" /></picture></a>
+  <a href="https://dharshann.vercel.app/"><picture><source media="(max-width: 960px)" srcset="./assets/crimson/visit-portfolio-compact.svg" /><img src="./assets/crimson/visit-portfolio.svg" alt="Portfolio" /></picture></a><a href="https://www.linkedin.com/in/02-dharshan/"><picture><source media="(max-width: 960px)" srcset="./assets/crimson/visit-linkedin-compact.svg" /><img src="./assets/crimson/visit-linkedin.svg" alt="LinkedIn" /></picture></a><a href="https://github.com/dharshan-02?tab=repositories"><picture><source media="(max-width: 960px)" srcset="./assets/crimson/visit-repositories-compact.svg" /><img src="./assets/crimson/visit-repositories.svg" alt="Repositories" /></picture></a>
 </p>
 
 ### Selected projects
