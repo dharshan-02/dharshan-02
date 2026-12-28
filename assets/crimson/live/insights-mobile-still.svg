@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="520" viewBox="0 0 780 520" font-family="Arial,sans-serif" role="img">
-<title>264 contributions over 27 active days. Current streak 2 days, longest streak 5 days. 28 Dec 2025 – 27 Dec 2026. 243 contributions in the last 30 days.</title>
+<title>278 contributions over 28 active days. Current streak 3 days, longest streak 5 days. 28 Dec 2025 – 28 Dec 2026. 257 contributions in the last 30 days.</title>
 <defs>
 <linearGradient id="velvet" x2="1" y2=".6"><stop stop-color="#200f17"/><stop offset="1" stop-color="#0e0f14"/></linearGradient>
 <linearGradient id="line"><stop stop-color="#ff2d57"/><stop offset=".54" stop-color="#ff4067"/><stop offset="1" stop-color="#ff967e"/></linearGradient>
@@ -7,51 +7,51 @@
 </defs>
 
 <rect width="100%" height="100%" rx="20" fill="url(#velvet)"/>
-<g transform="translate(120 38)" stroke="#ff647d" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M-19 0H-8M8 0H19M8 0a8 8 0 1 0-16 0a8 8 0 1 0 16 0"/></g><text x="120" y="105" text-anchor="middle" fill="#fff7f5" font-size="44" font-weight="600">264</text><text x="120" y="150" text-anchor="middle" fill="#f3dee3" font-size="23" font-weight="400">Contributions</text>
-<path d="M210 27v110" stroke="#422731"/><g transform="translate(300 38)" stroke="#ff647d" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M-15-12H15V15H-15ZM-15-3H15M-7-17V-8M7-17V-8M-6 6l4 4 8-8"/></g><text x="300" y="105" text-anchor="middle" fill="#fff7f5" font-size="44" font-weight="600">27</text><text x="300" y="150" text-anchor="middle" fill="#f3dee3" font-size="23" font-weight="400">Active days</text>
+<g transform="translate(120 38)" stroke="#ff647d" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M-19 0H-8M8 0H19M8 0a8 8 0 1 0-16 0a8 8 0 1 0 16 0"/></g><text x="120" y="105" text-anchor="middle" fill="#fff7f5" font-size="44" font-weight="600">278</text><text x="120" y="150" text-anchor="middle" fill="#f3dee3" font-size="23" font-weight="400">Contributions</text>
+<path d="M210 27v110" stroke="#422731"/><g transform="translate(300 38)" stroke="#ff647d" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M-15-12H15V15H-15ZM-15-3H15M-7-17V-8M7-17V-8M-6 6l4 4 8-8"/></g><text x="300" y="105" text-anchor="middle" fill="#fff7f5" font-size="44" font-weight="600">28</text><text x="300" y="150" text-anchor="middle" fill="#f3dee3" font-size="23" font-weight="400">Active days</text>
 <path d="M390 27v110" stroke="#422731"/><g transform="translate(480 68)">
       <circle r="46" fill="#ff647d" fill-opacity=".05" stroke="#ff647d" stroke-opacity=".42" stroke-width="1.5"/>
       <circle r="40" fill="none" stroke="#ff647d" stroke-opacity=".75" stroke-dasharray="1.4 6.45" stroke-width="2.8"/>
-      <g class="orbit" style="animation-delay:-6s"><path d="M-46 0A46 46 0 0 1 0-46" fill="none" stroke="#ff647d" stroke-width="3.2" stroke-linecap="round"/><path d="M-6-46l6-6 6 6-6 6Z" fill="#ffe9df"/></g></g><text x="480" y="71" text-anchor="middle" fill="#ff647d" font-size="34" font-weight="600">2</text><text x="480" y="92" text-anchor="middle" fill="#ff647d" font-size="16" font-weight="400">days</text><text x="480" y="150" text-anchor="middle" fill="#f3dee3" font-size="23" font-weight="400">Current streak</text>
+      <g class="orbit" style="animation-delay:-6s"><path d="M-46 0A46 46 0 0 1 0-46" fill="none" stroke="#ff647d" stroke-width="3.2" stroke-linecap="round"/><path d="M-6-46l6-6 6 6-6 6Z" fill="#ffe9df"/></g></g><text x="480" y="71" text-anchor="middle" fill="#ff647d" font-size="34" font-weight="600">3</text><text x="480" y="92" text-anchor="middle" fill="#ff647d" font-size="16" font-weight="400">days</text><text x="480" y="150" text-anchor="middle" fill="#f3dee3" font-size="23" font-weight="400">Current streak</text>
 <path d="M570 27v110" stroke="#422731"/><g transform="translate(660 68)">
       <circle r="46" fill="#ffac95" fill-opacity=".05" stroke="#ffac95" stroke-opacity=".42" stroke-width="1.5"/>
       <circle r="40" fill="none" stroke="#ffac95" stroke-opacity=".75" stroke-dasharray="1.4 6.45" stroke-width="2.8"/>
       <g class="orbit" style="animation-delay:-9s"><path d="M-46 0A46 46 0 0 1 0-46" fill="none" stroke="#ffac95" stroke-width="3.2" stroke-linecap="round"/><path d="M-6-46l6-6 6 6-6 6Z" fill="#ffe9df"/></g></g><text x="660" y="71" text-anchor="middle" fill="#ffac95" font-size="34" font-weight="600">5</text><text x="660" y="92" text-anchor="middle" fill="#ffac95" font-size="16" font-weight="400">days</text><text x="660" y="150" text-anchor="middle" fill="#f3dee3" font-size="23" font-weight="400">Longest streak</text>
-<text x="390" y="189" text-anchor="middle" fill="#cabac1" font-size="21" font-weight="400">28 Dec 2025 – 27 Dec 2026</text>
+<text x="390" y="189" text-anchor="middle" fill="#cabac1" font-size="21" font-weight="400">28 Dec 2025 – 28 Dec 2026</text>
 <path d="M30 205h720" stroke="#483138" stroke-width="1.5"/>
-<text x="30" y="248" text-anchor="start" fill="#fff7f5" font-size="26" font-weight="600">243 contributions in 30 days</text>
-<text x="750" y="248" text-anchor="end" fill="#ffac95" font-size="23" font-weight="500">Peak  69  ·  27 Dec</text>
-<path stroke-dasharray="3 7" d="M72 470h669" stroke="#483138" stroke-width="1.5"/><text x="60" y="476" text-anchor="end" fill="#cfbec3" font-size="21" font-weight="400">0</text><path stroke-dasharray="3 7" d="M72 383h669" stroke="#483138" stroke-width="1.5"/><text x="60" y="389" text-anchor="end" fill="#cfbec3" font-size="21" font-weight="400">35</text><path stroke-dasharray="3 7" d="M72 295h669" stroke="#483138" stroke-width="1.5"/><text x="60" y="301" text-anchor="end" fill="#cfbec3" font-size="21" font-weight="400">70</text>
-<g class="plot"><path d="M72 470L95 470L118 470L141 470L164 470L187 463L210 463L233 470L257 470L280 470L303 470L326 470L349 470L372 470L395 425L418 405L441 470L464 463L487 470L510 470L533 395L556 430L580 428L603 445L626 403L649 470L672 470L695 470L718 418L741 298" fill="none" stroke="#f62549" stroke-opacity=".11" stroke-width="13" stroke-linejoin="round"/><path fill="url(#area)" d="M72 470L95 470L118 470L141 470L164 470L187 463L210 463L233 470L257 470L280 470L303 470L326 470L349 470L372 470L395 425L418 405L441 470L464 463L487 470L510 470L533 395L556 430L580 428L603 445L626 403L649 470L672 470L695 470L718 418L741 298V470H72Z"/>
-<path fill="none" d="M72 470L95 470L118 470L141 470L164 470L187 463L210 463L233 470L257 470L280 470L303 470L326 470L349 470L372 470L395 425L418 405L441 470L464 463L487 470L510 470L533 395L556 430L580 428L603 445L626 403L649 470L672 470L695 470L718 418L741 298" stroke="url(#line)" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="248" text-anchor="start" fill="#fff7f5" font-size="26" font-weight="600">257 contributions in 30 days</text>
+<text x="750" y="248" text-anchor="end" fill="#ffac95" font-size="23" font-weight="500">Peak  77  ·  27 Dec</text>
+<path stroke-dasharray="3 7" d="M72 470h669" stroke="#483138" stroke-width="1.5"/><text x="60" y="476" text-anchor="end" fill="#cfbec3" font-size="21" font-weight="400">0</text><path stroke-dasharray="3 7" d="M72 383h669" stroke="#483138" stroke-width="1.5"/><text x="60" y="389" text-anchor="end" fill="#cfbec3" font-size="21" font-weight="400">40</text><path stroke-dasharray="3 7" d="M72 295h669" stroke="#483138" stroke-width="1.5"/><text x="60" y="301" text-anchor="end" fill="#cfbec3" font-size="21" font-weight="400">80</text>
+<g class="plot"><path d="M72 470L95 470L118 470L141 470L164 463L187 463L210 470L233 470L257 470L280 470L303 470L326 470L349 470L372 431L395 413L418 470L441 463L464 470L487 470L510 404L533 435L556 433L580 448L603 411L626 470L649 470L672 470L695 424L718 302L741 457" fill="none" stroke="#f62549" stroke-opacity=".11" stroke-width="13" stroke-linejoin="round"/><path fill="url(#area)" d="M72 470L95 470L118 470L141 470L164 463L187 463L210 470L233 470L257 470L280 470L303 470L326 470L349 470L372 431L395 413L418 470L441 463L464 470L487 470L510 404L533 435L556 433L580 448L603 411L626 470L649 470L672 470L695 424L718 302L741 457V470H72Z"/>
+<path fill="none" d="M72 470L95 470L118 470L141 470L164 463L187 463L210 470L233 470L257 470L280 470L303 470L326 470L349 470L372 431L395 413L418 470L441 463L464 470L487 470L510 404L533 435L556 433L580 448L603 411L626 470L649 470L672 470L695 424L718 302L741 457" stroke="url(#line)" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+
+
+
+
+<g><title>3 Dec · 3 contributions</title><circle cx="164" cy="463" r="6" fill="#ffac95" stroke="#270d18" stroke-width="2.5"/></g>
+<g><title>4 Dec · 3 contributions</title><circle cx="187" cy="463" r="6" fill="#ffac95" stroke="#270d18" stroke-width="2.5"/></g>
 
 
 
 
 
-<g><title>3 Dec · 3 contributions</title><circle cx="187" cy="463" r="6" fill="#ffac95" stroke="#270d18" stroke-width="2.5"/></g>
-<g><title>4 Dec · 3 contributions</title><circle cx="210" cy="463" r="6" fill="#ffac95" stroke="#270d18" stroke-width="2.5"/></g>
+
+
+<g><title>12 Dec · 18 contributions</title><circle cx="372" cy="431" r="6" fill="#ffac95" stroke="#270d18" stroke-width="2.5"/></g>
+<g><title>13 Dec · 26 contributions</title><circle cx="395" cy="413" r="6" fill="#ffac95" stroke="#270d18" stroke-width="2.5"/></g>
+
+<g><title>15 Dec · 3 contributions</title><circle cx="441" cy="463" r="6" fill="#ffac95" stroke="#270d18" stroke-width="2.5"/></g>
+
+
+<g><title>18 Dec · 30 contributions</title><circle cx="510" cy="404" r="6" fill="#ffac95" stroke="#270d18" stroke-width="2.5"/></g>
+<g><title>19 Dec · 16 contributions</title><circle cx="533" cy="435" r="6" fill="#ffac95" stroke="#270d18" stroke-width="2.5"/></g>
+<g><title>20 Dec · 17 contributions</title><circle cx="556" cy="433" r="6" fill="#ffac95" stroke="#270d18" stroke-width="2.5"/></g>
+<g><title>21 Dec · 10 contributions</title><circle cx="580" cy="448" r="6" fill="#ffac95" stroke="#270d18" stroke-width="2.5"/></g>
+<g><title>22 Dec · 27 contributions</title><circle cx="603" cy="411" r="6" fill="#ffac95" stroke="#270d18" stroke-width="2.5"/></g>
 
 
 
-
-
-
-
-<g><title>12 Dec · 18 contributions</title><circle cx="395" cy="425" r="6" fill="#ffac95" stroke="#270d18" stroke-width="2.5"/></g>
-<g><title>13 Dec · 26 contributions</title><circle cx="418" cy="405" r="6" fill="#ffac95" stroke="#270d18" stroke-width="2.5"/></g>
-
-<g><title>15 Dec · 3 contributions</title><circle cx="464" cy="463" r="6" fill="#ffac95" stroke="#270d18" stroke-width="2.5"/></g>
-
-
-<g><title>18 Dec · 30 contributions</title><circle cx="533" cy="395" r="6" fill="#ffac95" stroke="#270d18" stroke-width="2.5"/></g>
-<g><title>19 Dec · 16 contributions</title><circle cx="556" cy="430" r="6" fill="#ffac95" stroke="#270d18" stroke-width="2.5"/></g>
-<g><title>20 Dec · 17 contributions</title><circle cx="580" cy="428" r="6" fill="#ffac95" stroke="#270d18" stroke-width="2.5"/></g>
-<g><title>21 Dec · 10 contributions</title><circle cx="603" cy="445" r="6" fill="#ffac95" stroke="#270d18" stroke-width="2.5"/></g>
-<g><title>22 Dec · 27 contributions</title><circle cx="626" cy="403" r="6" fill="#ffac95" stroke="#270d18" stroke-width="2.5"/></g>
-
-
-
-<g><title>26 Dec · 21 contributions</title><circle cx="718" cy="418" r="6" fill="#ffac95" stroke="#270d18" stroke-width="2.5"/></g>
-<g><title>27 Dec · 69 contributions</title><circle class="peak" cx="741" cy="298" r="15" fill="#ffac95" opacity=".32"/><circle cx="741" cy="298" r="8" fill="#ffac95" stroke="#270d18" stroke-width="2.5"/></g></g><text x="72" y="505" text-anchor="start" fill="#d7c6c8" font-size="22" font-weight="400">28 Nov</text><text x="233" y="505" text-anchor="middle" fill="#d7c6c8" font-size="22" font-weight="400">5 Dec</text><text x="395" y="505" text-anchor="middle" fill="#d7c6c8" font-size="22" font-weight="400">12 Dec</text><text x="556" y="505" text-anchor="middle" fill="#d7c6c8" font-size="22" font-weight="400">19 Dec</text><text x="741" y="505" text-anchor="end" fill="#d7c6c8" font-size="22" font-weight="400">27 Dec</text>
+<g><title>26 Dec · 21 contributions</title><circle cx="695" cy="424" r="6" fill="#ffac95" stroke="#270d18" stroke-width="2.5"/></g>
+<g><title>27 Dec · 77 contributions</title><circle class="peak" cx="718" cy="302" r="15" fill="#ffac95" opacity=".32"/><circle cx="718" cy="302" r="8" fill="#ffac95" stroke="#270d18" stroke-width="2.5"/></g>
+<g><title>28 Dec · 6 contributions</title><circle cx="741" cy="457" r="6" fill="#ffac95" stroke="#270d18" stroke-width="2.5"/></g></g><text x="72" y="505" text-anchor="start" fill="#d7c6c8" font-size="22" font-weight="400">29 Nov</text><text x="233" y="505" text-anchor="middle" fill="#d7c6c8" font-size="22" font-weight="400">6 Dec</text><text x="395" y="505" text-anchor="middle" fill="#d7c6c8" font-size="22" font-weight="400">13 Dec</text><text x="556" y="505" text-anchor="middle" fill="#d7c6c8" font-size="22" font-weight="400">20 Dec</text><text x="741" y="505" text-anchor="end" fill="#d7c6c8" font-size="22" font-weight="400">28 Dec</text>
 </svg>
